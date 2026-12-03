@@ -15,6 +15,8 @@
     transition: transform .5s cubic-bezier(0.25, 1, 0.5, 1),
    backdrop-filter 0.3s ease-in-out,
      box-shadow 0.5s ease-in-out;
+     border: 0px solid red;
+     
 
 
 }
@@ -53,6 +55,7 @@ position: relative;
 display: grid;
 place-items: center;
 
+
 }
 
 
@@ -75,6 +78,7 @@ place-items: center;
 
   background-color: rgba(255, 255, 255,0);
   backdrop-filter: blur(0px);
+ 
 
   
 
@@ -95,14 +99,14 @@ place-items: center;
     position: absolute;
     left: 50%;
   
-    transform: translate(-50%);
+    transform: translateX(-50%);
 
   
 
 }
 
   .site-logo{
-    width: 2.5rem;
+    width: 3rem;
     display: grid;
     place-items: center;
     border: 0px solid red;
@@ -136,8 +140,7 @@ place-items: center;
      font-family: 'Runiga', sans-serif;  */
          
 
-        font-weight: 5
-        00;
+        font-weight: 500;
 /*      text-transform: uppercase;   */ 
     
         
@@ -162,7 +165,7 @@ place-items: center;
     
 
 font-family: 'Manrope';
-    font-family: 'Marcellus';
+
 
 
     

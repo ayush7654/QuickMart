@@ -21,6 +21,7 @@ import AppleScalingWindow from "./AppleScalingWindow/AppleScalingWindow";
 import { Check } from 'lucide-react';
 import BrandsSection from "../../components/BrandsSection/BrandsSection";
 import ExploreCollection from "../../components/ExploreCollection/ExploreCollection";
+import SkincareCollection from "../../components/SkincareCollection/SkincareCollection";
 
 
 
@@ -51,6 +52,8 @@ const {isAtTop} = useStoreData();
              <DiscountProducts/>
      
         <Collections /> 
+
+    
           <TrendingComponent />
          <AppleScalingWindow/>
          

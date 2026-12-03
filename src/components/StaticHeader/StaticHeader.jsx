@@ -82,7 +82,7 @@ useEffect(() => {
 <div
   className={`
     static-header-wrapper
-    ${ headerTheme === "white"
+    ${ headerTheme === "white" && location.pathname==='/'
         ? "header-force-white"
         : "header-force-black"
     }
@@ -105,9 +105,9 @@ useEffect(() => {
      
      <Link to ='/' className="site-logo-wrapper"> 
                  
-             <span className="site-logo"> <img src='/SampleLogoWhite.png'/></span> 
-             {/*     <span className='header-site-name'>Medley</span>   */}
-                 <SiteLogo/>
+             <span className="site-logo"> <img src='/sampleSiteLogo9.png'/></span> 
+        
+              {/*    <SiteLogo/> */}
                
      </Link>
 

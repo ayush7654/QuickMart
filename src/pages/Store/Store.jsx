@@ -281,7 +281,7 @@ useEffect(() => {
 
 
 
-console.log(sampleTesting)
+
   
   return (
     <div className="Store-Page">
