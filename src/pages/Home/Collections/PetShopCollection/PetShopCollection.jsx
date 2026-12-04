@@ -121,6 +121,7 @@ const [hoveredIndex, setHoveredIndex] = useState(null);
           index={index}
           imgPath='PetCareImages'/>)}
     </motion.div>
+    
     </div>
 
     

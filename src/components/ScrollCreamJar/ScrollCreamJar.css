@@ -1,0 +1,47 @@
+.jar-scroll-track {
+  position: relative;
+  height: 100%;
+  --lid-progress: 0;
+  
+  
+}
+
+.jar-sticky-stage {
+  position: sticky;
+  top: 0rem;
+  height: 120vh;
+  display: flex;
+  align-items: end;
+  justify-content: center;
+}
+
+.jar-svg {
+  width: 320px;
+  height: 320px;
+  overflow: visible;
+}
+
+.jar-lid {
+  transform-origin: 160px 104px;
+  transform: translateY(calc(var(--lid-progress) * -68px))
+    translateX(calc(var(--lid-progress) * 14px))
+    rotate(calc(var(--lid-progress) * -18deg));
+  will-change: transform;
+}
+
+.jar-cream {
+  transform-origin: 160px 134px;
+  transform: translateY(calc(var(--lid-progress) * -6px))
+    scale(calc(1 + var(--lid-progress) * 0.03));
+  transition: transform 60ms linear;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .jar-lid {
+    transform: translateY(-68px) translateX(14px) rotate(-18deg);
+  }
+
+  .jar-cream {
+    transform: translateY(-6px) scale(1.03);
+  }
+}
