@@ -24,7 +24,7 @@ const skincareData =[
     {title:'Nourishing Face Oil',img1:'skincareA1.jpg',img2:'skincareA2.jpg',price:'98',brand:'Aevi'},
 
     {title:'Shea Body Butter',img1:'skincareB1.jpg',img2:'skincareB2.jpg',price:'70',brand:'Sheacare'},
-    {title:'Touch Me Cream',img1:'skincareC3.jpg',img2:'skincareC2.jpg',price:'29',brand:'Koba'},
+    {title:'Touch Me Cream',img1:'skincareC1.jpg',img2:'skincareC2.jpg',price:'29',brand:'Koba'},
         {title:'The Ordinary Niacinamide',img1:'skincareE1.jpg',img2:'skincareE2.jpg',price:'19',brand:'The Ordinary'},
 ]
 
