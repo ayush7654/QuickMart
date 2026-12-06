@@ -1,6 +1,6 @@
 import React, { useState, useRef, useEffect } from 'react';
-import SlideFrame from './../SlideFrame/SlideFrame';
-import ScrollButton from '../ScrollingButton/ScrollingButton';
+import SlideFrame from '../../../components/SlideFrame/SlideFrame';
+import ScrollButton from '../../../components/ScrollingButton/ScrollingButton';
 import './ExploreCollection.css';
 
 const images = [

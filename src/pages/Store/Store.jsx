@@ -17,7 +17,7 @@ import { X } from "lucide-react";
 
 import { useStoreData } from "../../components/StoreDataContext";
 import CategoryDataProvider from "../../components/CategoryDataProvider";
-import ExploreCollection from "../../components/ExploreCollection/ExploreCollection";
+import ExploreCollection from "./ExploreCollection/ExploreCollection";
 import "./Store.css";
 
 import { useScroll } from "../../components/ScrollData/ScrollData";

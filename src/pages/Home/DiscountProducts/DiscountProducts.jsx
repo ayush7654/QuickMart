@@ -6,7 +6,7 @@ import { slideUpVariants } from '../../../components/AnimationVariants';
 import HomeProduct from '../HomeProduct/HomeProduct'
 import { getProductById } from '../../../api'
 import { motion } from 'framer-motion';
-import CoverflowCarousel from '../../../components/CoverflowCarousel/CoverflowCarousel';
+
 export default function DiscountProducts() {
   const [homeProducts, setHomeProducts] = useState([]);
 

@@ -7,7 +7,7 @@ import OrderDetails from "./OrderDetails/OrderDetails";
 import CartLoading from "./CartLoading/CartLoading";
 import CheckoutForm from "./CheckoutForm/CheckoutForm";
 import AnimatedUnderline from "../../components/AnimatedUnderline/AnimatedUnderline";
-import PageHeader from "../../components/PageHeader/PageHeader";
+
 import { useCartList } from "../../components/CartListProvider";
 
 import './Cart.css'

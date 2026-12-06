@@ -7,9 +7,9 @@ import { FiHeart } from 'react-icons/fi';
 import { HiShoppingCart,HiOutlineShoppingCart } from 'react-icons/hi';
 import { MdStar, MdStarBorder, MdStarHalf } from 'react-icons/md';
 import AnimatedUnderline from './AnimatedUnderline/AnimatedUnderline';
-import BracketButton from './BracketButton/BracketButton';
+
 import ScrollButton from './ScrollingButton/ScrollingButton';
-import IconButton from './IconButton/IconButton';
+
 
 
 

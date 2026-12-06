@@ -1,9 +1,9 @@
 import React from 'react'
 import './Logged_Out.css'
-import BracketButton from '../../../../components/BracketButton/BracketButton'
+
 import ScrollButton from '../../../../components/ScrollingButton/ScrollingButton'
 import FloatingInput from '../../../../components/FloatingInput/FloatingInput'
-import IconButton from '../../../../components/IconButton/IconButton'
+
 import { FiLock } from "react-icons/fi";
 import { HiMail } from "react-icons/hi";
 import { HiLockClosed } from "react-icons/hi";

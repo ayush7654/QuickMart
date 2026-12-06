@@ -5,7 +5,7 @@ import { slideUpVariants } from '../../../components/AnimationVariants';
 
 import './NewArrivals.css';
 import { getProductById } from '../../../api';
-import CoverflowCarousel from '../../../components/CoverflowCarousel/CoverflowCarousel';
+
 
 export default function NewArrivals() {
   const [homeProducts, setHomeProducts] = useState([]);

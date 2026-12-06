@@ -1,6 +1,6 @@
 import {useRef} from "react";
 import { useLocation, Link } from "react-router-dom";
-import ImgCarousel from "./ImgCarousel/ImgCarousel";
+
 import BrandCarousel from "./BrandComponent/BrandComponent";
 import Collections from "./Collections/Collections";
 import DiscountProducts from "./DiscountProducts/DiscountProducts";
@@ -19,8 +19,8 @@ import { useStoreData } from "../../components/StoreDataContext";
 import './Home.css';
 import AppleScalingWindow from "./AppleScalingWindow/AppleScalingWindow";
 import { Check } from 'lucide-react';
-import BrandsSection from "../../components/BrandsSection/BrandsSection";
-import ExploreCollection from "../../components/ExploreCollection/ExploreCollection";
+import BrandsSection from "./BrandsSection/BrandsSection";
+import ExploreCollection from "../Store/ExploreCollection/ExploreCollection";
 
 
 

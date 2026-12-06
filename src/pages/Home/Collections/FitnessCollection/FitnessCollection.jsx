@@ -71,7 +71,7 @@ const loopBanners = [...banners, ...banners];
 
 
   return (
-    <div className='Fitness-Collection-wrapper'  >
+    <div className='Fitness-Collection-wrapper'>
      <div className="fitness-container"
      data-header-theme="white"
       style={{backgroundImage:`url(HomeCollections/${videoFiles[videoIndex].img})`}}>
