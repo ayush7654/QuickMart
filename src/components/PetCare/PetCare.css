@@ -1,0 +1,94 @@
+.petcare-collection-wrapper{
+    width: 100%;
+    height: 250vh;
+/*     background-color: rgb(234, 224, 199); */
+    position: relative;
+    border: 0px solid black;
+    overflow: hidden;
+      background-color:rgb(241, 241, 230);
+}
+
+.dog-animation{
+    position: absolute;
+    top: -10rem;
+    width: 100%;
+    aspect-ratio: 1/1;
+
+
+}
+
+.petcare-content-wrapper{
+    width: 100%;
+    height: 100vh;
+    position: absolute;
+  /*   background-color: aquamarine;  */
+
+    display: flex;
+}
+
+.petcare-content{
+    flex: 1;
+    height: 100%;
+     font-family: 'Figtree';
+      font-family: 'Bebas Neue';
+     font-size: 12rem;
+     padding: 2rem;
+     user-select: none;
+
+}
+
+.pet-text{
+    display: flex;
+    flex-direction: column;
+    color:rgb(227, 53, 41 )
+
+}
+
+.petcare-left{
+/*     background-color: orange; */
+}
+
+.petcare-right{
+  /*   background-color: skyblue; */
+    display: flex;
+    justify-content: end;
+    text-align: end;
+   
+
+}
+
+.pet-right-text{
+ border: 0px solid green;
+ position: relative;
+}
+
+.pet-textbox-wrapper{
+    display: flex;
+    align-items: center;
+   justify-content: end;
+   gap: 1rem;
+}
+
+.petcare-textbox{
+   position: absolute;
+   left: 50%;
+   transform: translateX(-50%);
+    display: flex;
+    flex-direction: column;
+    text-align: end;
+    font-family: 'Figtree';
+    font-size: 1rem;
+    text-transform: uppercase;
+    font-weight: 600;
+
+}
+
+
+.petcare-lower-wrapper{
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    height: 100vh;
+    border: 1px solid blue;
+}
+

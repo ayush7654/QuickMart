@@ -1,14 +1,14 @@
 
-import React, { useState, useEffect ,useRef} from 'react';
 
-import { motion, useScroll, useTransform } from "framer-motion";
-
-
+import React from "react";
+import PetCare from "../PetCare/PetCare";
 
 
 
 
  import "./Testing.css";
+
+
 
 
 
@@ -23,11 +23,11 @@ export default function Testing() {
 
 
 
-
   return (
 <div className="testing-div">
 
 
+<PetCare/>
 
 
  </div>
@@ -53,14 +53,22 @@ export default function Testing() {
   </div> */}
 
 
-  {/*   <video 
-              src="/skincare-video.mp" 
-              muted 
-              autoPlay 
-              loop 
-              playsInline
-              className="hero-video"
-            />   */}
 
 
-             {/*  <img src="skincare-sample.jpg" alt="" /> */}
+
+
+
+
+             {/* 
+<div className="petsVideo-wrapper">
+    <video
+    src="/PetsVideo.webm"
+    muted
+    autoPlay
+    loop
+    playsInline
+    className="oval-video"
+  />   
+</div> */}
+
+{/* <CurvingLine/> */}

@@ -140,7 +140,7 @@ const handleScroll = () => {
 
             <g transform="rotate 0 500 250)">
               <image
-                href="/wipe-texture19.jpg"
+                href="wipe-texture19.jpg"
                 x="0"
                 y="0"
                 width="100%"
@@ -179,7 +179,7 @@ const handleScroll = () => {
    <span id='home-head-tagline'>The daily essentials for healthy skin.</span>
     </div>
  
-         <motion.div className='collection-Products-container'
+        {/*  <motion.div className='collection-Products-container'
           variants={productAnimation}
   initial="hidden"
   whileInView="visible"
@@ -192,7 +192,7 @@ const handleScroll = () => {
           product={product}
           index={index}
           imgPath='SkincareImages'/>)}
-    </motion.div>
+    </motion.div> */}
     
     </div>
 

@@ -31,13 +31,13 @@ const containerVariants = {
    
      
 
-      <FitnessCollection productAnimation={containerVariants} />
-
+      {/* <FitnessCollection productAnimation={containerVariants} />
+ */}
    {/*   <SolarCollection productAnimation={containerVariants}/>  */}
  
       <PetShopCollection productAnimation={containerVariants}/>
 
-          <SkincareCollection productAnimation={containerVariants}/>
+       <SkincareCollection productAnimation={containerVariants}/> 
 
           
 
