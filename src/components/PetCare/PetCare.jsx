@@ -3,8 +3,8 @@ import { useEffect, useRef } from "react";
 import './PetCare.css'
 import lottie from "lottie-web";
 import dogAnimation from "../../assets/Dog.json";
+import AntiGravityFloat from '../AntiGravityFloat/AntiGravityFloat';
 
-import CurvingLine from '../CurvingLine/CurvingLine';
 export default function PetCare() {
 
 
@@ -56,11 +56,15 @@ const containerRef = useRef(null);
   </div>
 
         
-<div ref={containerRef} className='dog-animation' />
+ <div ref={containerRef} className='dog-animation' /> 
 
 
 <div className="petcare-lower-wrapper">
-<CurvingLine/>
+  
+   <AntiGravityFloat/> 
+
+
+
 </div>
 
 

@@ -17,6 +17,9 @@ import PetCare from "../PetCare/PetCare";
 
 
 
+
+
+
 export default function Testing() {
 
 
@@ -27,7 +30,10 @@ export default function Testing() {
 <div className="testing-div">
 
 
-<PetCare/>
+ <PetCare/>  
+
+
+
 
 
  </div>

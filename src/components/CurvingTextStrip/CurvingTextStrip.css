@@ -1,0 +1,36 @@
+.curving-strip-wrapper {
+  width: 100%;
+  overflow: hidden;
+  line-height: 0;
+  border: 0px solid red;
+}
+
+.curving-strip-svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.curving-strip-band {
+  fill: none;
+  stroke: rgb(227, 53, 41 );
+  stroke-width: 54;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.curving-strip-text {
+  fill: #ffffff;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    sans-serif;
+  font-size: 21px;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  opacity: 0;
+  transition: opacity 350ms ease;
+}
+
+.curving-strip-text.is-ready {
+  opacity: 1;
+}
