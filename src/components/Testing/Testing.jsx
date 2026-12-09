@@ -1,8 +1,9 @@
 
 
 import React from "react";
-import PetCare from "../PetCare/PetCare";
 
+import { motion, useInView } from "framer-motion";
+import { useRef } from "react";
 
 
 
@@ -18,23 +19,42 @@ import PetCare from "../PetCare/PetCare";
 
 
 
-
-
 export default function Testing() {
 
 
+  const containerRef = useRef(null);
 
+  const isInView = useInView(containerRef, {
+    amount: 0.7,
+    once: true,
+  });
 
+  const words = ["Happy", "pets", "make"];
 
   return (
 <div className="testing-div">
 
-
- <PetCare/>  
-
-
-
-
+   <div className="text-wrapper" ref={containerRef}>
+      {words.map((word, index) => (
+        <div className="text-mask" key={index}>
+          <motion.span
+            initial={{ clipPath: "inset(0 100% 0 0)" }}
+            animate={
+              isInView
+                ? { clipPath: "inset(0 0% 0 0)" }
+                : {}
+            }
+            transition={{
+              duration: 1.2,
+              delay: index * 0.2,
+              ease: [0.76, 0, 0.24, 1],
+            }}
+          >
+            {word}
+          </motion.span>
+        </div>
+      ))}
+    </div>
 
  </div>
 

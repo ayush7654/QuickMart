@@ -1,11 +1,11 @@
 .petcare-collection-wrapper{
     width: 100%;
-    height: 250vh;
+    min-height: 250vh;
 /*     background-color: rgb(234, 224, 199); */
     position: relative;
     border: 0px solid black;
     overflow: hidden;
-      background-color:rgb(241, 241, 230);
+   
 }
 
 .dog-animation{
@@ -19,11 +19,12 @@
 
 .petcare-content-wrapper{
     width: 100%;
-    height: 100vh;
-    position: absolute;
+    height: 150vh;
+  
   /*   background-color: aquamarine;  */
-
+border: 0px solid black;
     display: flex;
+     background-color:rgb(240, 240, 225);
 }
 
 .petcare-content{
@@ -31,9 +32,12 @@
     height: 100%;
      font-family: 'Figtree';
       font-family: 'Bebas Neue';
-     font-size: 12rem;
+
+     font-size: 13rem;
      padding: 2rem;
      user-select: none;
+     text-transform: uppercase;
+
 
 }
 
@@ -41,6 +45,12 @@
     display: flex;
     flex-direction: column;
     color:rgb(227, 53, 41 );
+ 
+  text-box-trim: trim-both; /* or trim-start / trim-end */
+  text-box-edge: cap alphabetic; /
+    
+
+
 
 }
 
@@ -63,16 +73,18 @@
 }
 
 .pet-textbox-wrapper{
+    width: 50%;
     display: flex;
     align-items: center;
    justify-content: end;
    gap: 1rem;
+   position: absolute;
+   top: 6rem;
+   border: 0px solid red;
 }
 
 .petcare-textbox{
-   position: absolute;
-   left: 50%;
-   transform: translateX(-50%);
+
     display: flex;
     flex-direction: column;
     text-align: end;
@@ -80,18 +92,21 @@
     font-size: 1rem;
     text-transform: uppercase;
     font-weight: 600;
+ 
+
+    
 
 }
 
 
 .petcare-lower-wrapper{
-    position: absolute;
-    bottom: 0;
+
     width: 100%;
     height: 100vh;
     border: 0px solid blue;
     display: flex;
     align-items: end;
+         background-color:rgb(240, 240, 225);
 }
 
 .petcare-lower{

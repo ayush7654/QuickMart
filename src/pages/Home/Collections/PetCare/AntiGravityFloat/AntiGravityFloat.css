@@ -76,7 +76,7 @@ position: absolute;
   position: absolute;
   bottom: 0;
   border: 0px solid red;
-    filter: drop-shadow(20px 10px 10px rgba(50, 50, 50, 0.4));
+    filter: drop-shadow(20px 10px 10px rgba(50, 50, 50, 0.35));
 }
 .petfood-bowl-image img{
   width: 28rem;
@@ -88,6 +88,7 @@ position: absolute;
   aspect-ratio: 1/1;
   border: 0px solid black;
   position: relative;
+  z-index: 1;
   
 }
 
@@ -104,7 +105,8 @@ position: absolute;
   width: 100%;
   height: auto;
   display: block;
-   filter: drop-shadow(10px 10px 5px rgba(50, 50, 50, 0.25));
+   filter: drop-shadow(10px 10px 5px rgba(80, 80, 80, 0.15));
+  
  
 }
 

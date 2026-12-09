@@ -5,6 +5,7 @@ import FitnessCollection from './FitnessCollection/FitnessCollection';
 import SolarCollection from './SolarCollection/SolarCollection';
 import PetShopCollection from './PetShopCollection/PetShopCollection';
 import SkincareCollection from './SkincareCollection/SkincareCollection';
+import PetCare from './PetCare/PetCare';
 import { motion } from "framer-motion";
 export default function Collections() {
 
@@ -38,6 +39,8 @@ const containerVariants = {
       <PetShopCollection productAnimation={containerVariants}/>
 
        <SkincareCollection productAnimation={containerVariants}/> 
+
+       <PetCare/>
 
           
 

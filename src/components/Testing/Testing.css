@@ -78,3 +78,19 @@ width: 120vh;
   height: 100vh;
 
 }
+
+.text-wrapper {
+  display: flex;
+  gap: 10px;
+  flex-direction: column;
+  font-size: 10rem;
+}
+
+.text-mask {
+  overflow: hidden;
+}
+
+.text-mask span {
+  display: inline-block;
+  will-change: transform, filter, opacity;
+}
