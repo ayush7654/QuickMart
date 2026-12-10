@@ -1,22 +1,22 @@
 import React from 'react'
 import { useState , useEffect, useRef } from "react";
-import './PetCare.css'
+import './PetcareCollection.css'
 import lottie from "lottie-web";
 import dogAnimation from "../../../../assets/Dog.json";
 import AntiGravityFloat from './AntiGravityFloat/AntiGravityFloat';
 import { motion ,useInView} from "framer-motion";
 import CollectionProduct from '../CollectionProduct/CollectionProduct';
-import TextAnimation from '../../../../components/TextAnimation';
-  const PetProducts=[
-    {title:'Cyclone Dog Jacket',img1:'SamplePetImg5.jpg',img2:'SamplePetImg2.jpg',price:'95',brand:'Cyclone'},
 
-    {title:'Bigfoot Dog Jacket',img1:'SamplePetImg12.jpg',img2:'SamplePetImg13.jpg',price:'75',brand:'Bigfoot'},
-    {title:'Cyclone Dog Jacket',img1:'SamplePetImg6.jpg',img2:'SamplePetImg7.jpg',price:'95',brand:'Cyclone'},
-        {title:'Proshell Dog Jacket',img1:'SamplePetImg8.jpg',img2:'SamplePetImg9.jpg',price:'89',brand:'Proshell'},
+  const PetProducts=[
+    {title:'Dry Dog Food',img1:'PetcareA6.jpg',img2:'PetcareA7.jpg',price:'15',brand:'Munchies'},
+
+    {title:'Indoor Dog Bed',img1:'PetcareB3.jpg',img2:'PetcareB4.jpg',price:'26',brand:'Pupkits'},
+    {title:'Lite Dog Harness',img1:'PetcareC5.jpg',img2:'PetcareC7.jpg',price:'30',brand:'Sunny Tails'},
+        {title:'Proshell Dog Jacket',img1:'PetcareD1.jpg',img2:'PetcareD2.jpg',price:'89',brand:'Proshell'},
 ]
 
 
-export default function PetCare({productAnimation}) {
+export default function PetcareCollection({productAnimation}) {
 
   const [hoveredIndex, setHoveredIndex] = useState(null);
 

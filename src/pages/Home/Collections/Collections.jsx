@@ -3,10 +3,11 @@ import './Collections.css'
 import StackingEffect from './StackingEffect/StackingEffect';
 import FitnessCollection from './FitnessCollection/FitnessCollection';
 import SolarCollection from './SolarCollection/SolarCollection';
-import PetShopCollection from './PetShopCollection/PetShopCollection';
+
 import SkincareCollection from './SkincareCollection/SkincareCollection';
-import PetCare from './PetCare/PetCare';
+
 import { motion } from "framer-motion";
+import PetcareCollection from './PetCare/PetcareCollection';
 export default function Collections() {
 
 
@@ -32,15 +33,15 @@ const containerVariants = {
    
      
 
-      {/* <FitnessCollection productAnimation={containerVariants} />
- */}
+     <FitnessCollection productAnimation={containerVariants} />
+ 
    {/*   <SolarCollection productAnimation={containerVariants}/>  */}
  
-      <PetShopCollection productAnimation={containerVariants}/>
+      
 
        <SkincareCollection productAnimation={containerVariants}/> 
 
-       <PetCare/>
+       <PetcareCollection productAnimation={containerVariants}/>
 
           
 
