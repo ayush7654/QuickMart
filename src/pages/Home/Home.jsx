@@ -49,14 +49,14 @@ const {isAtTop} = useStoreData();
                <NewArrivals />
 
   
-             <DiscountProducts/>
+    
      
         <Collections /> 
 
     
           <TrendingComponent />
          <AppleScalingWindow/>
-         
+                  <DiscountProducts/>
          
                <BrandsSection/>
   

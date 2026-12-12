@@ -257,13 +257,13 @@ whileInView={{
             }}
             className={`floating-img ${image.className}`}
           >
-            <img src={image.src} alt="" />
+            <img src={`HomeCollections/PetCareImages/${image.src}`} alt="" />
           </div>
         ))}
       </div>
 
       <div className="petfood-bowl-image">
-        <img src="petfood-bowl1.png" alt="" />
+        <img src="HomeCollections/PetCareImages/petfood-bowl1.png" alt="" />
       </div>
     </div>
   )

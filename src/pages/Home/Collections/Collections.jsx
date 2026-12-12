@@ -35,7 +35,7 @@ const containerVariants = {
 
      <FitnessCollection productAnimation={containerVariants} />
  
-   {/*   <SolarCollection productAnimation={containerVariants}/>  */}
+   <SolarCollection productAnimation={containerVariants}/>  
  
       
 

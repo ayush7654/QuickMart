@@ -15,14 +15,13 @@ export default function NewArrivals() {
               12: { 
       brand: 'Annibale Colombo', 
       name: "Annibale Colombo Sofa", 
-      thumbnail: 'whiteSofa2.jpg' 
+      thumbnail: 'WhiteSofa.jpg' 
     },
-         86: { brand: 'Casual Comfort', name: 'Man Short Sleeve Shirt', thumbnail: 'BeachShirt3.jpg' },
+         86: { brand: 'Casual Comfort', name: 'Man Short Sleeve Shirt', thumbnail: 'BlueShirt.jpg' },
 
    
-  
- 89: { brand: 'Nike', name: 'Nike Baseball Cleats', thumbnail: 'NikeCleats.jpg' },
-     66:{ brand: 'Kitchen Accessories', name: 'Microwave Oven', thumbnail: 'microwave.jpg' },
+  174: {  brand: 'Prada',  name: "Prada Women Bag",  thumbnail: 'BluePrada.jpg' },
+     182:{ brand: 'Kitchen Accessories', name: 'Green Crystal Earring', thumbnail: 'GreenRing.jpg' },
     
 
    
@@ -31,7 +30,7 @@ export default function NewArrivals() {
   useEffect(() => {
     async function fetchAllProducts() {
       try {
-        const idsToFetch = [12,86,89,66];
+        const idsToFetch = [12,86,174,182];
         const loadedProducts = [];
 
         for (const id of idsToFetch) {

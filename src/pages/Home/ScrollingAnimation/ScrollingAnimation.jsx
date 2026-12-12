@@ -4,6 +4,7 @@ import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { motion } from "framer-motion";
 
+
 gsap.registerPlugin(ScrollTrigger);
 
 const containerVariants = {
@@ -110,6 +111,9 @@ export default function ScrollingAnimation({ isAtTop }) {
 
   return (
     <div className="scroll-section" ref={sectionRef}  >
+
+
+
    {/*    <motion.div 
       variants={containerVariants}
       initial="hidden"
@@ -142,20 +146,20 @@ export default function ScrollingAnimation({ isAtTop }) {
 
       <div className="grid-container-wrapper">
         <div className="grid-content">
-      {/*     <div className="site-title-wrapper">
+  {/*   <div className="site-title-wrapper">
             <div className="hero-title2">ananta</div>
             <div className="title-tag">Refine Living</div>
-          </div> */}
-
+          </div> 
+ */}
           <div className="main-image-wrapper" ref={mainImgRef}>
-        {/*   <video 
+          <video 
               src="/clothingIntroVideo.mp4" 
               muted 
               autoPlay 
               loop 
               playsInline
               className="hero-video"
-            />   */}
+            />   
           </div>
 
           <div style={{ opacity: isAtTop ? 1 : 0 }} className="store-scroll-down-wrapper">

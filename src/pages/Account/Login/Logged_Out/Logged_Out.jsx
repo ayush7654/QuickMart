@@ -61,10 +61,7 @@ export default function Logged_Out({email,password,setEmail,setPassword,signIn})
      id='account-button' style={{pointerEvents:email || password?'auto':'none'}}
      className={email || password ?'account-button-active':'account-button-inactive'} 
       onClick={signIn} >
-          <ScrollButton
-  text='Log In'
-
-/>
+          <ScrollButton text='Log In' />
       </div> 
    </div>
     

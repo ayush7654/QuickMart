@@ -1,0 +1,247 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+.signup-page {
+  min-height: 100vh;
+  background-color: #ffffff;
+  color: #18181b;
+  font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto,
+    sans-serif;
+  display: flex;
+  align-items: stretch;
+  justify-content: center;
+}
+
+.signup-container {
+  width: 100%;
+  max-width: 90rem;
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 1fr 1.04fr;
+  padding: 1.5rem;
+  gap: 1.5rem;
+}
+
+
+
+/* Right Showcase Column */
+.showcase-column {
+  position: relative;
+  min-height: 38.75rem;
+  display: flex;
+}
+
+.showcase-card {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  border-radius: 1.5rem;
+  overflow: hidden;
+  background:
+    radial-gradient(
+      circle at 72% 18%,
+      rgba(255, 224, 194, 0.92) 0%,
+      rgba(250, 178, 128, 0.65) 32%,
+      transparent 62%
+    ),
+    radial-gradient(
+      circle at 24% 24%,
+      rgba(219, 174, 152, 0.72) 0%,
+      transparent 52%
+    ),
+    radial-gradient(
+      circle at 86% 68%,
+      rgba(247, 110, 56, 0.9) 0%,
+      rgba(224, 84, 38, 0.55) 45%,
+      transparent 72%
+    ),
+    radial-gradient(
+      circle at 48% 54%,
+      rgba(166, 63, 34, 0.95) 0%,
+      rgba(116, 48, 36, 0.85) 55%,
+      transparent 80%
+    ),
+    linear-gradient(160deg, #caa89b 0%, #9b4730 48%, #5b3838 100%);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 2.25rem;
+}
+
+/* Soft organic wave overlay for depth */
+.showcase-card::before {
+  content: "";
+  position: absolute;
+  inset: -15%;
+  background: radial-gradient(
+    ellipse 65% 85% at 62% 55%,
+    rgba(255, 165, 112, 0.35),
+    rgba(92, 42, 36, 0.25) 60%,
+    transparent 80%
+  );
+  filter: blur(1.75rem);
+  pointer-events: none;
+}
+
+.showcase-content {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 0.875rem;
+  /* Reserve space in bottom-right corner for the arrow buttons */
+  padding-right: 7rem;
+}
+
+.tag-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.625rem;
+}
+
+.pill-tag {
+  padding: 0.5rem 1rem;
+  border-radius: 999rem;
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: #ffffff;
+  background: rgba(255, 255, 255, 0.14);
+  border: 0.0625rem solid rgba(255, 255, 255, 0.28);
+  backdrop-filter: blur(0.75rem);
+  -webkit-backdrop-filter: blur(0.75rem);
+}
+
+.quote-glass {
+  padding: 1.5rem 1.625rem;
+  border-radius: 1.125rem;
+  background: linear-gradient(
+    135deg,
+    rgba(255, 255, 255, 0.18) 0%,
+    rgba(255, 255, 255, 0.08) 100%
+  );
+  border: 0.0625rem solid rgba(255, 255, 255, 0.24);
+  backdrop-filter: blur(1rem);
+  -webkit-backdrop-filter: blur(1rem);
+}
+
+.quote-text {
+  margin: 0;
+  font-size: 1.5   rem;
+  line-height: 1.32;
+  font-weight: 500;
+  letter-spacing: -0.015em;
+  color: #ffffff;
+}
+
+.author-block {
+  margin-top: 0.25rem;
+}
+
+.author-name {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #ffffff;
+  line-height: 1.35;
+}
+
+.author-role {
+  font-size: 0.75rem;
+  color: rgba(255, 255, 255, 0.8);
+  line-height: 1.35;
+}
+
+/* Bottom-right navigation controls */
+.nav-controls {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  gap: 0.625rem;
+  padding: 0.75rem 0 0 0.875rem;
+  background-color: #ffffff;
+  border-top-left-radius: 1.25rem;
+}
+
+.nav-btn {
+  width: 3.25rem;
+  height: 3.25rem;
+  border-radius: 0.75rem;
+  border: 0.0625rem solid #e4e4e7;
+  background-color: #ffffff;
+  color: #18181b;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.nav-btn:hover {
+  background-color: #f4f4f5;
+  border-color: #d4d4d8;
+}
+
+.button-icon{
+width: 1.8rem;
+  aspect-ratio: 1 / 1;
+  min-width: 0;
+  min-height: 0;
+  overflow: hidden;
+  border: 0px solid red;
+  display: grid;
+  place-items: center;
+}
+
+.button-icon img{
+display: block;
+  max-width: 100%;
+  max-height: 100%;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+}
+
+/* Responsive Breakpoints */
+@media (max-width: 64rem) {
+  .signup-container {
+    grid-template-columns: 1fr;
+    padding: 1rem;
+  }
+
+  .form-column {
+    padding: 2rem 1rem;
+  }
+
+  .showcase-column {
+    min-height: 28.75rem;
+  }
+
+  .showcase-content {
+    padding-right: 0;
+    padding-bottom: 4rem;
+  }
+}
+
+@media (max-width: 30rem) {
+  .heading {
+    font-size: 1.875rem;
+  }
+
+  .showcase-card {
+    padding: 1.375rem;
+  }
+
+  .quote-text {
+    font-size: 1.1875rem;
+  }
+
+  .nav-btn {
+    width: 2.875rem;
+    height: 2.875rem;
+  }
+}

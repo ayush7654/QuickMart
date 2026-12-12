@@ -107,7 +107,7 @@ useEffect(() => {
                  
              <span className="site-logo"> <img src='/sampleSiteLogo9.png'/></span> 
         
-              {/*    <SiteLogo/> */}
+             <SiteLogo/> 
                
      </Link>
 

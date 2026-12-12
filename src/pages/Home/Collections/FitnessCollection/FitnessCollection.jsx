@@ -17,9 +17,9 @@ const [isOpen, setIsOpen] = useState(false);
 
 // 1. Store your videos in an array
 const videoFiles = [
- {id:0,videoSrc:'/HomeCollections/Fitness-Video3.mp4', color:'rgb(255, 224, 0)',img:'/WeightImg4.jpg'},
- {id:1,videoSrc:'/HomeCollections/Fitness-Video4.mp4', color:'rgb(183, 110, 255)',img:'/YogaMatImg2.jpg'},
- {id:2,videoSrc:'/HomeCollections/Fitness-Video5.mp4', color:'rgb( 247, 187, 206 )',img:'/MachineImg1.jpg'}
+ {id:0,videoSrc:'Fitness-Video3.mp4', color:'rgb(255, 224, 0)',img:'WeightImg4.jpg'},
+ {id:1,videoSrc:'Fitness-Video4.mp4', color:'rgb(183, 110, 255)',img:'YogaMatImg2.jpg'},
+ {id:2,videoSrc:'Fitness-Video6.mp4', color:'rgb( 247, 187, 206 )',img:'MachineImg1.jpg'}
  
 ];
 
@@ -74,12 +74,12 @@ const loopBanners = [...banners, ...banners];
     <div className='Fitness-Collection-wrapper'>
      <div className="fitness-container"
      data-header-theme="white"
-      style={{backgroundImage:`url(HomeCollections/${videoFiles[videoIndex].img})`}}>
+      style={{backgroundImage:`url(HomeCollections/FitnessImages/${videoFiles[videoIndex].img})`}}>
      <div className={`fitness-video-wrapper ${isOpen ? 'fitness-video-expanded' : ''}`}>
       <video 
        key={videoFiles[videoIndex].id} // Forces re-render to start the new video immediately
        className="fitness-video-content"
-       src={videoFiles[videoIndex].videoSrc} 
+       src={`HomeCollections/FitnessImages/${videoFiles[videoIndex].videoSrc}`} 
        autoPlay 
        loop 
        muted 
@@ -122,13 +122,14 @@ const loopBanners = [...banners, ...banners];
              </div>
            ))}
          </div>
-       </div>
        
      
            
                     
          </div> 
 
+    
+    </div>
          <div className='collection-product-wrapper'>   
    <div  id='home-head-wrapper'>
     Fitness Hub 

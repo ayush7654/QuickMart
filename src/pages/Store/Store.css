@@ -42,7 +42,7 @@
 
   width: 100%;
   z-index: 9;
-  margin-top: 2rem;
+  margin-top: 5rem;
 
 
 }
@@ -85,30 +85,8 @@
 
 }
 
-.current-category-wrapper{
-  border: 0px solid red;
 
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-}
 
-.store-current-category{
-  text-transform: uppercase;
-  font-size: 2rem;
-
-  font-family: 'Manrope';
-  font-weight: 600;
-
-}
-
-.current-sub-category{
-  font-size:1rem;
-  padding: 10px ;
-  font-family: 'Courier New', Courier, monospace;
-  text-transform: capitalize;
-   font-family: 'Marcellus';
-}
 
 
 .store-info-wrapper{
@@ -122,14 +100,31 @@
     font-size: .9rem;
     font-weight: 400;
     color:black;
-    border: 0px solid green;
+  
     z-index: 9;
     background-color: white;
 border: 0px solid black;
+position: relative;
+padding: 2rem 0rem;
+
   
     
   
  
+}
+
+.store-category{
+ position: absolute;
+ left: 50%;
+ transform: translateX(-50%);
+  text-transform: uppercase;
+  
+  font-size: 2rem;
+
+  font-family: 'Manrope';
+    font-family: 'Figtree';
+  font-weight: 500;
+
 }
 
 .store-info-section{
@@ -155,8 +150,9 @@ border: 0px solid black;
   gap: 10px;
   cursor: pointer;
    font-family: 'Marcellus';
-
+ font-family: 'Manrope';
    border: 0px solid black;
+   font-weight: 500;
    padding: 5px;
    border-radius: 8px;
    text-transform: capitalize;

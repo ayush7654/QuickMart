@@ -12,20 +12,16 @@ export default function DiscountProducts() {
 
   // 1. Define your hardcoded overrides
   const productOverrides = {
-
-      173: {  brand: 'Prada',  name: "Heshe Women's Leather Bag",  thumbnail: 'BrownBag.jpg' },
-  96: { brand: 'Rolex', name: 'Rolex Cellini Moonphase', thumbnail: 'MenWatch6.jpg' },
-
   
-    101: { brand: 'Apple', name: 'AirPods Max Silver', thumbnail: 'AirPodMax5.jpg' },
+ 89: { brand: 'Nike', name: 'Nike Baseball Cleats', thumbnail: 'NikeCleats2.jpg' },
 
+  96: { brand: 'Rolex', name: 'Rolex Cellini Moonphase', thumbnail: 'RolexImg2.jpg' },
+    
+    7: {  brand: 'Chanel', name: "Chanel Coco Noir Eau De",  thumbnail: 'perfume.jpg' },
+      
+ 
 
-
-    7: { 
-      brand: 'Chanel', 
-      name: "Chanel Coco Noir Eau De", 
-      thumbnail: 'perfume.jpg' 
-    },
+      101: { brand: 'Apple', name: 'AirPods Max Silver', thumbnail: 'AirpodMax7.jpg' },
        
 
   };
@@ -33,7 +29,7 @@ export default function DiscountProducts() {
   useEffect(() => {
     async function fetchAllProducts() {
       try {
-        const idsToFetch = [173,96,101,7];
+        const idsToFetch = [89,96,7,101];
         const loadedProducts = [];
         
         for (const id of idsToFetch) {

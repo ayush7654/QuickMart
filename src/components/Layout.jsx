@@ -27,7 +27,7 @@ export default function Home(){
    
    const [searchBarToggle,setSearchBarToggle]= useState(false)
    
-   const [showOverlay, setShowOverlay] = useState(false);
+
 
    const [animationStatus, setAnimationStatus] = useState('idle');
 
@@ -37,7 +37,7 @@ export default function Home(){
 
    const {isOpen,setIsOpen} = useStoreData();
 
-   const overlayVisible = isOpen || showOverlay;
+   
 
    const sampleTesting='Its working'
    
@@ -93,7 +93,7 @@ setSearchBarToggle(i)
   const [currentPanel,setCurrentPanel] = useState('')   /* search (top) , menu bar (left), cart (right) , storefilter (left)   */
 
 
-
+const overlayVisible = isPanelOpen;
 
    
     return(
@@ -103,7 +103,7 @@ setSearchBarToggle(i)
 
     <div  className={`root${isHomePage ?'home':'nothome'} ${isPanelOpen?currentPanel:''} `} style={{position:"relative"}}>
 
- 
+<div className={`overlay-blur ${overlayVisible ? 'is-visible' : ''}`}></div>
 
 {/* <div className="middleLine"></div>  */}
 
@@ -111,7 +111,7 @@ setSearchBarToggle(i)
   <SearchPage
     currentToggle={searchBarToggle} 
     toggleSwitch={SearchToggle} 
-    toggleOverlay={setShowOverlay} 
+    
      closePanel={closePanel}
   
   />

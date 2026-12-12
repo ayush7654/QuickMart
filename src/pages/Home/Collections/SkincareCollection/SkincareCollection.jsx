@@ -103,12 +103,12 @@ const handleScroll = () => {
       {/* Layer 1: Background */}
       <div className="skincare-background">
  <video
-    src="/skincare-video.mp4"
+    src="HomeCollections/SkincareImages/skincare-video.mp4"
     muted
     autoPlay
     loop
     playsInline
-    className="oval-video"
+    className="skincare-video"
   />  
  
         </div> 
@@ -140,7 +140,7 @@ const handleScroll = () => {
 
             <g transform="rotate 0 500 250)">
               <image
-                href="wipe-texture19.jpg"
+                href="HomeCollections/SkincareImages/glass-texture.jpg"
                 x="0"
                 y="0"
                 width="100%"

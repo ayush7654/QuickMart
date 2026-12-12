@@ -12,7 +12,7 @@ import CollectionProduct from '../CollectionProduct/CollectionProduct';
 
     {title:'Indoor Dog Bed',img1:'PetcareB3.jpg',img2:'PetcareB4.jpg',price:'26',brand:'Pupkits'},
     {title:'Lite Dog Harness',img1:'PetcareC5.jpg',img2:'PetcareC7.jpg',price:'30',brand:'Sunny Tails'},
-        {title:'Proshell Dog Jacket',img1:'PetcareD1.jpg',img2:'PetcareD2.jpg',price:'89',brand:'Proshell'},
+        {title:'Ceramic Pet Bowl',img1:'PetcareD1.jpg',img2:'PetcareD2.jpg',price:'39',brand:'Rawry'},
 ]
 
 

@@ -29,6 +29,7 @@ import StoreSearch from "./StoreSearch/StoreSearch";
 
 import {LuSlidersHorizontal} from 'react-icons/lu';
 import { useOutletContext } from "react-router-dom";
+import ImageEntrance from "../../components/ImageEntrance/ImageEntrance";
 const getLayoutByWidth = () => {
   if (typeof window === 'undefined') return 3; // Fallback for SSR (e.g., Next.js)
   if (window.innerWidth < 700) return 2;
@@ -287,8 +288,8 @@ useEffect(() => {
     <div className="Store-Page">
 
 <div className="store-UI-wrapper">
-       <ExploreCollection/>
-</div>
+   <ImageEntrance/>
+</div> 
 
 
     
@@ -313,11 +314,11 @@ useEffect(() => {
 
         <main className="store-content">
 
-  <div className="current-category-wrapper"> 
+{/*   <div className="current-category-wrapper"> 
                 <span className="current-sub-category">{currentCategory?selectedGroup: 'Store'}</span>
               <span className="store-current-category">{currentCategory?currentCategory.replace(/-/g, ' '):'The Vault '} </span>
             
-              </div>
+              </div> */}
 
 <div className="store-info-wrapper">
           
@@ -331,6 +332,8 @@ useEffect(() => {
 
        
              </div>
+
+             <span className="store-category">{currentCategory?currentCategory.replace(/-/g, ' '):'The Vault '} </span>
 
            
 
