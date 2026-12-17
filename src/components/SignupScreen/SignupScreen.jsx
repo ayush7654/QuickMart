@@ -35,10 +35,7 @@ export default function SignupScreen() {
   const [showPassword, setShowPassword] = useState(false);
   const [activeIndex, setActiveIndex] = useState(0);
 
-  const handleChange = (e) => {
-    const { name, value } = e.target;
-    setFormData((prev) => ({ ...prev, [name]: value }));
-  };
+
 
   const handleSubmit = (e) => {
     e.preventDefault();

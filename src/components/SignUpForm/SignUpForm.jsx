@@ -1,17 +1,52 @@
 import React ,{useState} from 'react'
 import './SignUpForm.css'
 import { div } from 'framer-motion/client';
+import { useFirebase } from '../FirebaseContext/Firebase';
 export default function SignUpForm() {
 
     const [mode, setMode] = useState("login");
       const [showPassword, setShowPassword] = useState(false);
-  const [activeIndex, setActiveIndex] = useState(0);
+
+      const firebase= useFirebase();
+
 
      const [formData, setFormData] = useState({
     name: "",
     email: "",
     password: "",
   });
+
+  /* form submit functions  */
+
+        const SignUp=()=>{
+        firebase.SignUpUser(formData.email,formData.password,formData.name)
+             setFormData({
+    name: " ",
+    email: " ",
+    password: " ",
+  });
+             
+       
+      
+    }
+
+    
+    const SignIn=()=>{
+        firebase.SignInUser(formData.email,formData.password)
+    }
+
+
+    const SignOut=()=>{
+        firebase.SignOutUser();
+                 setFormData({
+    name: " ",
+    email: " ",
+    password: " ",
+  });
+    }
+
+
+
 
   const isLogin = mode === "login";
 
@@ -156,7 +191,8 @@ const handleSwitch = (e) => {
                 <div className='forgot-password'>Forgot password?</div>
                 </div>}
 
-              <button type="submit" className="submit-btn">
+              <button type="submit" className="submit-btn"
+              onClick={mode==='login'?SignIn:SignUp}>
                 {copy.submitText}
               </button>
             </form>

@@ -314,11 +314,7 @@ useEffect(() => {
 
         <main className="store-content">
 
-{/*   <div className="current-category-wrapper"> 
-                <span className="current-sub-category">{currentCategory?selectedGroup: 'Store'}</span>
-              <span className="store-current-category">{currentCategory?currentCategory.replace(/-/g, ' '):'The Vault '} </span>
-            
-              </div> */}
+
 
 <div className="store-info-wrapper">
           
