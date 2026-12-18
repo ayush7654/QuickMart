@@ -4,7 +4,7 @@ import React from "react";
 
 import { useRef , useState } from "react";
 
-import SignupScreen from "../SignupScreen/SignupScreen";
+import Account from "../Account/Account";
 
 
 
@@ -34,7 +34,10 @@ export default function Testing() {
 <div className="testing-div">
 
 
-   <SignupScreen/>  
+
+
+
+
 
 
  </div>

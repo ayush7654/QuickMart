@@ -1,5 +1,5 @@
 import React, { useState } from "react";
-import "./SignupScreen.css";
+import "./Account.css";
 import SignUpForm from "../SignUpForm/SignUpForm";
 
 const TESTIMONIALS = [
@@ -26,7 +26,7 @@ const TESTIMONIALS = [
   },
 ];
 
-export default function SignupScreen() {
+export default function Account() {
   const [formData, setFormData] = useState({
     name: "",
     email: "",

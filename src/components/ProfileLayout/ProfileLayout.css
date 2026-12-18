@@ -1,0 +1,28 @@
+.profile-shell{
+    height: 100vh;
+    width: 100%;
+    
+    display: flex;
+    margin-top: 10rem;
+}
+
+
+
+.user_info_wrapper{
+      display: flex;
+    flex-direction: column;
+}
+
+.profile_nav_wrapper{
+ display: flex;
+  flex-direction: column;
+   
+}
+
+.profile-content{
+    flex: 1;
+
+    height: 100%;
+    
+  
+}
