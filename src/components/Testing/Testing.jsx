@@ -1,15 +1,22 @@
 
 
-import React from "react";
-
-import { useRef , useState } from "react";
-
-import Account from "../Account/Account";
+import { useEffect, useRef, useState } from "react";
+import { ChevronDown } from "lucide-react";
 
 
 
  import "./Testing.css";
-import LoginSuccess from "../LoginSuccess/LoginSuccess";
+import DropdownSelect from "../DropdownSelect/DropdownSelect";
+
+
+
+const countries = [
+  { label: "India", value: "IN" },
+  { label: "United States", value: "US" },
+  { label: "United Kingdom", value: "UK" },
+  { label: "Germany", value: "DE" },
+  { label: "Japan", value: "JP" },
+];
 
 
 
@@ -17,17 +24,11 @@ import LoginSuccess from "../LoginSuccess/LoginSuccess";
 
 
 
+export default function Testing(
 
+) {
 
-
-
-
-
-export default function Testing() {
-
-
-
-
+  const [country, setCountry] = useState("IN");
 
 
   return (
@@ -35,10 +36,12 @@ export default function Testing() {
 
 
 
-
-
-
-
+  <DropdownSelect
+        options={countries}
+        value={country}
+        onChange={setCountry}
+        placeholder="Select country"
+      />
 
  </div>
 

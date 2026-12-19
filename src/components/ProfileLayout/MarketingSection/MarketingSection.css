@@ -1,0 +1,103 @@
+.marketing_section{
+   display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    margin-bottom: 6rem;
+      width: 60%;
+}
+
+.market_head{
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+.market_subhead{
+    font-family: 'Figtree';
+    text-transform: uppercase;
+    font-weight: 600;
+}
+
+.market_input_box{
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    padding: 1rem 0rem ;
+    border-top:1px solid black;
+  
+}
+
+.market_input {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+    font-size: .85rem;
+   
+}
+
+.market_input input {
+    appearance: none;
+    -webkit-appearance: none;
+
+    width: 1.25rem;
+   aspect-ratio: 1/1;
+
+    border: 1px solid #000;
+    background: #fff;
+
+    cursor: pointer;
+    position: relative;
+    flex-shrink: 0;
+}
+
+/* Checked state */
+.market_input input:checked {
+    background: #000;
+}
+
+/* Checkmark */
+.market_input input:checked::after {
+    content: "";
+
+    position: absolute;
+    width: 6px;
+    height: 12px;
+
+    border: solid #fff;
+    border-width: 0 2px 2px 0;
+
+    top: 2px;
+    left: 6px;
+
+    transform: rotate(45deg);
+}
+
+.market_select {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.market_select label{
+    font-size: .8rem;
+}
+
+.emails-box{
+    padding: 1rem 0rem;
+border-top: 1px solid rgb(200,200,200,.5);
+}
+
+.emails-box p{
+    font-size: .85rem;
+    color:rgb(80,80,80);
+    margin: 1.5rem 0rem;
+    
+}
+
+.market_button{
+    background-color: black;
+    color:white;
+    
+}

@@ -1,0 +1,132 @@
+
+.custom-select {
+  position: relative;
+  width: 100%;
+  font-family: inherit;
+}
+
+/* Trigger button */
+
+.select-trigger {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  padding: 12px 15px;
+
+  background: #fff;
+  border: 1px solid #ddd;
+
+
+  color: #222;
+  font-size: 14px;
+  cursor: pointer;
+
+  transition: border-color 0.25s ease;
+}
+
+.select-trigger:hover,
+.select-trigger.active {
+  border-color: #222;
+}
+
+/* Arrow */
+
+.select-arrow {
+  transition: transform 0.25s ease;
+}
+
+.select-arrow.rotated {
+  transform: rotate(180deg);
+}
+
+/* Dropdown panel */
+
+.select-dropdown {
+  position: absolute;
+  left: 0;
+  width: 100%;
+
+  max-height: 200px;
+  overflow-y: auto;
+
+  background: #fff;
+  border: 1px solid #ddd;
+
+
+  z-index: 100;
+
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+
+  transition:
+    opacity 0.2s ease,
+    transform 0.2s ease,
+    visibility 0.2s ease;
+}
+
+/* Open downwards */
+
+.select-dropdown.open-down {
+  top: calc(100% + 6px);
+  transform: translateY(-8px);
+}
+
+/* Open upwards */
+
+.select-dropdown.open-up {
+  bottom: calc(100% + 6px);
+  transform: translateY(8px);
+}
+
+/* Active dropdown */
+
+.select-dropdown.open {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+  transform: translateY(0);
+}
+
+/* Options */
+
+.select-option {
+  display: block;
+  width: 100%;
+
+  padding: 11px 15px;
+
+  border: none;
+  background: transparent;
+
+  text-align: left;
+  font-size: 14px;
+  color: #333;
+
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.select-option:hover {
+  background: #f3f3f3;
+}
+
+.select-option.selected {
+  background: #eee;
+  background-color: rgb(0,120,255);
+  color:white;
+  font-weight: 500;
+}
+
+/* Scrollbar */
+
+.select-dropdown::-webkit-scrollbar {
+  width: 5px;
+}
+
+.select-dropdown::-webkit-scrollbar-thumb {
+  background: #bbb;
+  border-radius: 10px;
+}
