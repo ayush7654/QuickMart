@@ -1,0 +1,29 @@
+.repair_section{
+    display: flex;
+    flex-direction: column;
+    gap:1.5rem;
+    width: 60%;
+}
+
+.repair_box{
+    border-top: 1px solid rgb(200,200,200,.5);
+    padding: 1rem 0rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.repair_subhead{
+    font-family: 'Figtree';
+    font-weight: 500;
+    text-transform: uppercase;
+    font-size: 1.2rem;
+    
+}
+
+.repair_text{
+    line-height: 1.4rem;
+    font-size: .95rem;
+    color: rgb(50,50,50);
+   
+}

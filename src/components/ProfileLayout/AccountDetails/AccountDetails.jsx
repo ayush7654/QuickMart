@@ -20,7 +20,7 @@ export default function AccountDetails() {
 
         <div className="details_box info_box1">
          <div className="details_subhead edit_info">Personal Information
-            <span className='details_link'>Edit</span>
+            <span className='profile_link'>Edit</span>
          </div>
          {Object.entries(userInfo).map(([key, value]) => (
         <div key={key} className='details_userInfo'>
@@ -38,13 +38,13 @@ export default function AccountDetails() {
          <div className="details_box info_box2">
               <div className="details_subhead">Patchwork Membership</div>
               <div className="details_info_text">Joining the Patchwork community unlocks access to a host of exclusive benefits, elite services and special events that no other club can offer.</div>
-              <div className="details_link">Become a member</div>
+              <div className="profile_link">Become a member</div>
          </div>
 
          <div className="details_box info_box3">
             <div className="details_subhead">Password</div>
             <div className="details_info_text">Click the button below and a link will be sent to your current email address to reset your password</div>
-            <div className="details_link">Change Password</div>
+            <div className="profile_link">Change Password</div>
          </div>
         
       </div>

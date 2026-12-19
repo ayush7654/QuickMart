@@ -29,6 +29,7 @@ import OrdersSection from './components/ProfileLayout/OrdersSection/OrdersSectio
 import WishlistSection from './components/ProfileLayout/WishlistSection/WishlistSection';
 import AccountDetails from './components/ProfileLayout/AccountDetails/AccountDetails';
 import MarketingSection from './components/ProfileLayout/MarketingSection/MarketingSection';
+import RepairSection from './components/ProfileLayout/RepairSection/RepairSection';
 export const BreadCrumbContext = createContext()
 function App() {
   
@@ -63,6 +64,7 @@ function App() {
   <Route path="wishlist" element={<WishlistSection />} /> 
   <Route path="details" element={<AccountDetails />} /> 
   <Route path="marketing" element={<MarketingSection />} /> 
+  <Route path="repairs" element={<RepairSection />} /> 
 </Route>
 
        <Route path="/testing" element={<Testing/>}/>

@@ -14,9 +14,9 @@ export default function ProfileOverview() {
             <span className='ov_lower_head'>Can’t see your order here?</span>
             <span className='profile_text'>If your order was placed in the last few weeks, it may not show up here yet. In the meantime, if you need help with an order you can do the following:</span>
             <span className='profile_text'>For order details, please refer to your order confirmation email</span>
-            <span className='details_link'>Return an item</span>
-            <span className='details_link'>Contact customer service</span>
-            <span className='details_link'>Help Centre</span>
+            <span className='profile_link'>Return an item</span>
+            <span className='profile_link'>Contact customer service</span>
+            <span className='profile_link'>Help Centre</span>
         </div>
     </div>
   )
