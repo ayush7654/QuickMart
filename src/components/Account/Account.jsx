@@ -1,28 +1,31 @@
 import React, { useState } from "react";
 import "./Account.css";
 import SignUpForm from "../SignUpForm/SignUpForm";
-
+import AccountUI from "./AccountUI/AccountUI";
 const TESTIMONIALS = [
   {
-    tags: ["Community of designers", "Creative resources"],
+    tags: ["Endless Variety"],
     quote:
-      "I was able to reduce the time taken to present high-level designs by 35% using the platform.",
+      "Millions of products across every category",
     author: "Sara Bright",
     role: "Freelancer Designer",
+    background:'account-stock5.jpg'
   },
   {
-    tags: ["Design systems", "Fast handoff"],
+    tags: ["Best Prices"],
     quote:
-      "Our product team ships polished prototypes twice as fast without losing visual consistency.",
+      "Unbeatable deals and everyday value",
     author: "Marcus Chen",
     role: "Lead Product Designer",
+    background:'storeImg3.jpg'
   },
   {
-    tags: ["Team collaboration", "Reusable assets"],
+    tags: ["Fast Delivery"],
     quote:
-      "Having curated templates and live feedback in one place transformed how we review work.",
+      "Quick, reliable shipping right to your door.",
     author: "Elena Rostova",
     role: "Creative Director",
+    background:'storeImg4.jpg'
   },
 ];
 
@@ -64,7 +67,10 @@ export default function Account() {
 
         {/* Right Column: Warm Gradient Testimonial Card + Cutout Nav Buttons */}
         <aside className="showcase-column" aria-label="Customer testimonial">
-          <div className="showcase-card">
+          <div className="showcase-card"  style={{backgroundImage:`url(${TESTIMONIALS[activeIndex].background})`}} >
+
+      {/*     <AccountUI/>
+ */}
             <div className="showcase-content">
               <div className="tag-row">
                 {currentTestimonial.tags.map((tag) => (

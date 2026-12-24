@@ -6,17 +6,9 @@ import { ChevronDown } from "lucide-react";
 
 
  import "./Testing.css";
-import DropdownSelect from "../DropdownSelect/DropdownSelect";
+import SignUpForm from "../SignUpForm/SignUpForm";
 
-
-
-const countries = [
-  { label: "India", value: "IN" },
-  { label: "United States", value: "US" },
-  { label: "United Kingdom", value: "UK" },
-  { label: "Germany", value: "DE" },
-  { label: "Japan", value: "JP" },
-];
+import ScrollImageTransition from "../ScrollImageTransition/ScrollImageTransition";
 
 
 
@@ -28,20 +20,60 @@ export default function Testing(
 
 ) {
 
-  const [country, setCountry] = useState("IN");
+  const images = [
+    "/gridImg4.jpg",
+    "/gridImg7.jpg",
+    "/gridImg6.jpg",
+    "/gridImg5.jpg",
+  ];
 
+
+
+   const [activeImage, setActiveImage] = useState(0);
 
   return (
 <div className="testing-div">
 
 
+<div className="account-UI-wrapper">
+<div className="account-left account-half">
+  <SignUpForm/>
+</div>
 
-  <DropdownSelect
-        options={countries}
-        value={country}
-        onChange={setCountry}
-        placeholder="Select country"
-      />
+<div className="account-right account-half">
+
+
+{/*  <img src="gridImg5.jpg" alt="" />    */}
+{/*   <video
+        className="account-video"
+        src='/openingPackage.mp4'
+        autoPlay
+        muted
+       
+        playsInline
+      />    */}
+{/* <ExoFrameTransition slides={slides} /> */}
+
+ <ScrollImageTransition images={images}/> 
+
+
+
+<div className="account-right-content">
+  
+
+  
+
+  <span>Anything you want. <br />Right at your door.</span>
+</div>
+
+   <div className="account-logo"> <img src="sampleSiteLogo9.png" alt="" /> </div>
+</div>
+</div> 
+
+
+      
+        
+
 
  </div>
 
@@ -55,10 +87,9 @@ export default function Testing(
 
 
 
-
 }
 
-
+ {/*  */}
  {/*  <div className="site-label">
     <span>Patc</span>
     <span className='site-label-img'><img src="sampleSiteLogo9.png" alt="" /></span>

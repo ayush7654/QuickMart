@@ -1,0 +1,177 @@
+
+.scroll-transition-wrapper {
+  width: 100%;
+  position: relative;
+
+  --transition-duration: 1.5s;
+  --transition-ease: cubic-bezier(0.16, 1, 0.3, 1);
+  height: 100%;
+}
+
+/* Stage */
+
+.scroll-transition-stage {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  overflow: hidden;
+  background: #111;
+  isolation: isolate;
+}
+
+/* Image containers */
+
+.scroll-transition-image {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+
+  will-change: transform;
+}
+
+.scroll-transition-image img {
+  position: relative;
+  z-index: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  transform: scale(1);
+  will-change: transform;
+}
+
+/* Container movement */
+
+.exit-next {
+  animation: imageExitUp var(--transition-duration) var(--transition-ease) forwards;
+}
+
+.exit-prev {
+  animation: imageExitDown var(--transition-duration) var(--transition-ease) forwards;
+}
+
+.enter-next {
+  animation: imageEnterUp var(--transition-duration) var(--transition-ease) forwards;
+}
+
+.enter-prev {
+  animation: imageEnterDown var(--transition-duration) var(--transition-ease) forwards;
+}
+
+@keyframes imageExitUp {
+  from { transform: translateX(0); }
+  to { transform: translateX(-100%); }
+}
+
+@keyframes imageExitDown {
+  from { transform: translateX(0); }
+  to { transform: translateX(100%); }
+}
+
+@keyframes imageEnterUp {
+  0% {
+    transform: translateX(100%);
+    clip-path: polygon(100% 0, 100% 0, 100% 100%, 100% 100%);
+  }
+
+  15% {
+    clip-path: polygon(15% 0, 100% 0, 100% 100%, 0 100%);
+  }
+
+  100% {
+    transform: translateX(0);
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+  }
+}
+
+@keyframes imageEnterDown {
+  0% {
+    transform: translateX(-100%);
+    clip-path: polygon(0 0, 0 0, 0 100%, 0 100%);
+  }
+
+  15% {
+    clip-path: polygon(0 0, 100% 0, 85% 100%, 0 100%);
+  }
+
+  100% {
+    transform: translateX(0);
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 0 100%);
+  }
+}
+/* Image zoom */
+
+.exit-next img,
+.exit-prev img {
+  animation: zoomIn var(--transition-duration) var(--transition-ease) forwards;
+}
+
+.enter-next img,
+.enter-prev img {
+  animation: zoomOut var(--transition-duration) var(--transition-ease) forwards;
+}
+
+@keyframes zoomIn {
+  from { transform: scale(1); }
+  to { transform: scale(1.8); }
+}
+
+@keyframes zoomOut {
+  from { transform: scale(1.8); }
+  to { transform: scale(1); }
+}
+
+/* Controls */
+
+.scroll-transition-controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 25px;
+  padding: 20px;
+  position: absolute;
+  top: 1rem;
+}
+
+.scroll-transition-controls button {
+  width: 45px;
+  height: 45px;
+  border: 1px solid #ccc;
+  border-radius: 50%;
+  background: transparent;
+  color: inherit;
+  font-size: 20px;
+  cursor: pointer;
+  transition: background 0.3s, color 0.3s, border-color 0.3s;
+}
+
+.scroll-transition-controls button:hover:not(:disabled) {
+  background: #111;
+  color: white;
+  border-color: #111;
+}
+
+.scroll-transition-controls button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.transition-counter {
+  font-size: 13px;
+  letter-spacing: 2px;
+}
+
+.transition-counter span {
+  opacity: 0.4;
+}
+
+.ScrollImage_content{
+  position: absolute;
+  top:50%;
+  left: 50%;
+  transform: translate(-50%,-50%);
+  font-size: 3rem;
+  color: white;
+
+}

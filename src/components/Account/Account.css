@@ -17,12 +17,13 @@
 
 .signup-container {
   width: 100%;
-  max-width: 90rem;
+  max-width: 95%;
   min-height: 100vh;
   display: grid;
-  grid-template-columns: 1fr 1.04fr;
+  grid-template-columns: 1fr 1.5fr;
   padding: 1.5rem;
   gap: 1.5rem;
+  border: 0px solid black;
 }
 
 
@@ -32,6 +33,9 @@
   position: relative;
   min-height: 38.75rem;
   display: flex;
+  border: 1px solid green;
+
+  
 }
 
 .showcase-card {
@@ -40,7 +44,10 @@
   height: 100%;
   border-radius: 1.5rem;
   overflow: hidden;
-  background:
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+/*   background:
     radial-gradient(
       circle at 72% 18%,
       rgba(255, 224, 194, 0.92) 0%,
@@ -64,15 +71,16 @@
       rgba(116, 48, 36, 0.85) 55%,
       transparent 80%
     ),
-    linear-gradient(160deg, #caa89b 0%, #9b4730 48%, #5b3838 100%);
+    linear-gradient(160deg, #caa89b 0%, #9b4730 48%, #5b3838 100%); */
   display: flex;
   flex-direction: column;
   justify-content: flex-end;
   padding: 2.25rem;
+  display: none;
 }
 
 /* Soft organic wave overlay for depth */
-.showcase-card::before {
+/* .showcase-card::before {
   content: "";
   position: absolute;
   inset: -15%;
@@ -84,7 +92,7 @@
   );
   filter: blur(1.75rem);
   pointer-events: none;
-}
+} */
 
 .showcase-content {
   position: relative;
