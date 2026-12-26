@@ -3,7 +3,7 @@ import "./ScrollingAnimation.css";
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { motion } from "framer-motion";
-
+import SlantedSlider from "../../../components/SlantedSlider/SlantedSlider";
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -26,6 +26,16 @@ const itemVariants = {
     transition: { duration: 0.8, ease: "easeOut" } 
   },
 };
+
+  const images = [
+  "/RangeVid.mp4",
+    "/deliveryVid1.mp4",
+    "/LabelVid.mp4",
+    "/PatchworkVid.mp4",
+
+
+  ];
+
 
 export default function ScrollingAnimation({ isAtTop }) {
   const sectionRef = useRef(null);
@@ -152,14 +162,15 @@ export default function ScrollingAnimation({ isAtTop }) {
           </div> 
  */}
           <div className="main-image-wrapper" ref={mainImgRef}>
-          <video 
+      {/*     <video 
               src="/clothingIntroVideo.mp4" 
               muted 
               autoPlay 
               loop 
               playsInline
               className="hero-video"
-            />   
+            />   */} 
+      <SlantedSlider images={images}/>  
           </div>
 
           <div style={{ opacity: isAtTop ? 1 : 0 }} className="store-scroll-down-wrapper">

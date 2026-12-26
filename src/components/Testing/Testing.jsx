@@ -9,7 +9,7 @@ import { ChevronDown } from "lucide-react";
 import SignUpForm from "../SignUpForm/SignUpForm";
 
 import ScrollImageTransition from "../ScrollImageTransition/ScrollImageTransition";
-
+import SlantedSlider from "../SlantedSlider/SlantedSlider";
 
 
 
@@ -21,11 +21,21 @@ export default function Testing(
 ) {
 
   const images = [
-    "/gridImg4.jpg",
-    "/gridImg7.jpg",
-    "/gridImg6.jpg",
-    "/gridImg5.jpg",
+    "/RangeVid.mp4",
+    "/deliveryVid1.mp4",
+    "/LabelVid.mp4",
+    "/PatchworkVid.mp4",
+
+
   ];
+
+const SITE_FEATURES = [
+ 'Discover a wider, sharper selection.',
+    'Best-in-class prices, every day.',
+    'Curated labels, all in one place.',
+    'Stay ahead with latest trends.'
+];
+
 
 
 
@@ -35,6 +45,8 @@ export default function Testing(
 <div className="testing-div">
 
 
+
+
 <div className="account-UI-wrapper">
 <div className="account-left account-half">
   <SignUpForm/>
@@ -42,21 +54,8 @@ export default function Testing(
 
 <div className="account-right account-half">
 
-
-{/*  <img src="gridImg5.jpg" alt="" />    */}
-{/*   <video
-        className="account-video"
-        src='/openingPackage.mp4'
-        autoPlay
-        muted
-       
-        playsInline
-      />    */}
-{/* <ExoFrameTransition slides={slides} /> */}
-
- <ScrollImageTransition images={images}/> 
-
-
+ 
+{/*   <SlantedSlider images={images}/>   */}
 
 <div className="account-right-content">
   

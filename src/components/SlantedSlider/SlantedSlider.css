@@ -1,0 +1,83 @@
+.slider {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  cursor: pointer;
+  background: #000;
+}
+
+/* Layers stacked on top of each other */
+.slider__slide,
+.slider__mask,
+.slider__reveal,
+.slider__media,
+.slider__image,
+.slider__tint,
+.slider__content {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.slider__slide {
+  z-index: 1;
+  overflow: hidden;
+}
+
+.slider__slide--current {
+  z-index: 3;
+}
+
+/* Next slide: loading in the background, not shown */
+.slider__slide--waiting {
+  visibility: hidden;
+}
+
+.slider__mask {
+  overflow: hidden;
+}
+
+.slider__mask,
+.slider__reveal,
+.slider__media {
+  will-change: transform;
+}
+
+.slider__image {
+  object-fit: cover;
+}
+
+.slider__tint {
+  background: rgba(0, 0, 0, 0.15);
+}
+
+.slider__content {
+  display: flex;
+  align-items: end;
+  justify-content: center;
+}
+
+.slider__title {
+  position: relative;
+  margin-bottom: 10rem;
+
+  text-align: center;
+  color: #fff;
+  font-size: clamp(2rem, 5vw, 1.5rem);
+  font-weight: 500;
+  line-height: 1.15;
+}
+
+/* Mask that each word rises out of */
+.slider__word-mask {
+  display: inline-block;
+  overflow: hidden;
+  vertical-align: top;
+  padding-bottom: 0.15em; /* room for descenders like g and y */
+  margin-bottom: -0.15em;
+}
+
+.slider__word {
+  display: inline-block;
+}

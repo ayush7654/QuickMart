@@ -3,12 +3,7 @@ import React, { useState, useRef } from "react";
 import "./ScrollImageTransition.css";
 
 
-const SITE_CREDITS = [
-  'Browse millions of products.',
-'Stay ahead with latest trends.',
-'Find the best prices.',
-'Buy from hottest brands.'
-]
+
 
 
 
@@ -78,9 +73,7 @@ export default function ScrollImageTransition({ images = [] }) {
 
       </div>
 
-    <div className="ScrollImage_content">
-      {SITE_CREDITS[activeIndex]}
-    </div>
+
 
       {/* Navigation */}
       <div className="scroll-transition-controls">
