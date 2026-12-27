@@ -1,4 +1,4 @@
-import { useEffect, useLayoutEffect, useRef, useState } from "react";
+import { useLayoutEffect, useRef, useState ,useEffect} from "react";
 import "./SlantedSlider.css";
 import CarouselNav from "../CarouselNav/CarouselNav";
 
@@ -10,6 +10,7 @@ const LEAN = 0.25; // top corner leads the bottom by 25% of the width at the sta
 
 // Estimated from the timing of the recording
 const DURATION = 1200;
+const AUTOPLAY_DELAY = 4000; // ms each slide stays after its transition
 const EASING = "cubic-bezier(0.16, 1, 0.3, 1)"; // exponential ease-out
 
 // r is the distance left to travel: 1 = start, 0 = settled
@@ -69,37 +70,9 @@ function RevealText({ text }) {
   );
 }
 
-const isVideo = (src) => /\.(mp4|webm|ogv|mov|m4v)([?#]|$)/i.test(src);
 
-// A video is frozen during transitions and plays once its slide has landed
-function SlideMedia({ src, playing, rewind }) {
-  const ref = useRef(null);
 
-  useEffect(() => {
-    const video = ref.current;
-    if (!video) return; // this slide is an image
 
-    video.muted = true; // browsers only autoplay muted video
-    if (!playing) {
-      video.pause(); // holds the frame it is on
-      if (rewind && video.currentTime > 0) video.currentTime = 0;
-      return;
-    }
-    // Pause while the whole slider is scrolled out of view
-    const observer = new IntersectionObserver(([entry]) => {
-      if (entry.isIntersecting) video.play().catch(() => {});
-      else video.pause();
-    });
-    observer.observe(video.closest(".slider"));
-    return () => observer.disconnect();
-  }, [src, playing, rewind]);
-
-  return isVideo(src) ? (
-    <video ref={ref} src={src} muted loop playsInline preload="auto" className="slider__image" />
-  ) : (
-    <img src={src} alt="" draggable={false} className="slider__image" />
-  );
-}
 
 export default function SlantedSlider({ images, texts = SITE_FEATURES, height = "100vh" }) {
   const [slide, setSlide] = useState({ current: 0, previous: null, dir: 1 });
@@ -115,6 +88,12 @@ export default function SlantedSlider({ images, texts = SITE_FEATURES, height = 
       dir,
     }));
   };
+
+  useEffect(() => {
+  if (slide.previous !== null) return; // wait for the transition to finish
+  const timer = setTimeout(() => go(1), AUTOPLAY_DELAY);
+  return () => clearTimeout(timer);
+}, [slide, images.length]);
 
   useLayoutEffect(() => {
     const { current, previous, dir } = slide;
@@ -169,21 +148,12 @@ export default function SlantedSlider({ images, texts = SITE_FEATURES, height = 
     .sort((a, b) => a - b);
 
   return (
-    <div
-      role="region"
-      aria-label="Image slider"
-      tabIndex={0}
-      onClick={(e) => {
-        const box = e.currentTarget.getBoundingClientRect();
-        go(e.clientX - box.left > box.width / 2 ? 1 : -1);
-      }}
-      onKeyDown={(e) => {
-        if (e.key === "ArrowRight") go(1);
-        if (e.key === "ArrowLeft") go(-1);
-      }}
-      className="slider"
-      style={{ height }}
-    >
+  <div
+  role="region"
+  aria-label="Image slider"
+  className="slider"
+  style={{ height }}
+>
       {mounted.map((i) => {
         const active = i === current || i === previous;
         const state = i === current ? " slider__slide--current" : active ? "" : " slider__slide--waiting";
@@ -196,11 +166,9 @@ export default function SlantedSlider({ images, texts = SITE_FEATURES, height = 
           <div className="slider__mask">
             <div className="slider__reveal">
               <div className="slider__media">
-           <SlideMedia
-  src={images[i]}
-   playing={active}   /* To pause video while transition - playing={i === current && previous === null} */
-  rewind={!active}
-/>
+ <div className="slider__media">
+  <img src={images[i]} alt="" draggable={false} className="slider__image" />
+</div>
               </div>
               {/* Dark tint, under the text */}
               <div className="slider__tint" />

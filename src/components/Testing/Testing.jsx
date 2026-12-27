@@ -10,6 +10,7 @@ import SignUpForm from "../SignUpForm/SignUpForm";
 
 import ScrollImageTransition from "../ScrollImageTransition/ScrollImageTransition";
 import SlantedSlider from "../SlantedSlider/SlantedSlider";
+import CrossfadeSlider from "../CrossfadeSlider/CrossfadeSlider";
 
 
 
@@ -21,10 +22,10 @@ export default function Testing(
 ) {
 
   const images = [
-    "/RangeVid.mp4",
-    "/deliveryVid1.mp4",
-    "/LabelVid.mp4",
-    "/PatchworkVid.mp4",
+    "/gridImg4.jpg",
+    "/gridImg5.jpg",
+    "/gridImg1.jpg",
+    "/gridImg12.jpg",
 
 
   ];
@@ -54,8 +55,11 @@ const SITE_FEATURES = [
 
 <div className="account-right account-half">
 
- 
-{/*   <SlantedSlider images={images}/>   */}
+{/*  <SlantedSlider images={images}/>   */}
+
+{/* <img src="gridImg12.jpg" alt="" /> */}
+
+<CrossfadeSlider images={images}/>
 
 <div className="account-right-content">
   

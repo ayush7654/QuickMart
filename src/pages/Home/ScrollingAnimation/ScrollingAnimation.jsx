@@ -169,7 +169,7 @@ export default function ScrollingAnimation({ isAtTop }) {
           </div> 
  */}
           <div className="main-video-wrapper" ref={mainImgRef}>
- <video 
+             <video 
               src="/RangeVid.mp4" 
               muted 
               autoPlay 

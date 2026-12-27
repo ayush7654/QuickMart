@@ -1,0 +1,77 @@
+.fade {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  background: #000;
+}
+
+.fade__image,
+.fade__tint,
+.fade__content {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.fade__image {
+  object-fit: cover;
+}
+
+.fade__image--in {
+  animation: crossfade-zoom var(--fade-duration) cubic-bezier(0.65, 0, 0.25, 1) both;
+}
+
+@keyframes crossfade-zoom {
+  from {
+    opacity: 0;
+    transform: scale(1.08);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.fade__tint {
+  background: rgba(0, 0, 0, 0.15);
+}
+
+.fade__content {
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+}
+
+.fade__title {
+  color: #fff;
+  font-size: 1.5rem;
+  font-weight: 500;
+  line-height: 1.5;
+
+}
+
+.fade__line {
+  display: block;
+}
+
+/* Mask that each word rises out of */
+.fade__word-mask {
+  display: inline-block;
+  overflow: hidden;
+  vertical-align: top;
+  padding-bottom: 0.15em; /* room for descenders like g and y */
+  margin-bottom: -0.15em;
+}
+
+.fade__word {
+  display: inline-block;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .fade__image--in {
+    animation-duration: 1ms;
+  }
+}
