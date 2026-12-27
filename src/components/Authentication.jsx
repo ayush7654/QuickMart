@@ -6,7 +6,6 @@ import { useOutletContext } from "react-router-dom";
 import CartOut from "../pages/Cart/CartOut";
 import CartLoading from "../pages/Cart/CartLoading/CartLoading";
 
-
 export default function Authentication() {
   const cartList = useOutletContext();
   const firebase = useFirebase();

@@ -99,7 +99,6 @@ useEffect(() => {
   <div className='static-header' >
 
    <div className="static-header-content">
-
    
 
      

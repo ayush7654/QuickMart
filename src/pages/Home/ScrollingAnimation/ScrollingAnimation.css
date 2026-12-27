@@ -93,7 +93,7 @@ text-transform: uppercase;
 
 
 
-.main-image-wrapper {
+.main-video-wrapper {
 
  position: relative;
   overflow: hidden;
@@ -103,6 +103,14 @@ text-transform: uppercase;
   place-items: center;
 z-index: 10;
 
+}
+
+.main-video-wrapper::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.15);
+  pointer-events: none; /* clicks pass through the overlay */
 }
 
 .hero-video {

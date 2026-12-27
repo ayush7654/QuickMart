@@ -31,7 +31,14 @@ const itemVariants = {
   "/RangeVid.mp4",
     "/deliveryVid1.mp4",
     "/LabelVid.mp4",
-    "/PatchworkVid.mp4",
+    "/PatchworkVid.mp4", 
+
+/*     'gridImg5.jpg',
+    'gridImg5.jpg',
+    'gridImg5.jpg',
+    'gridImg5.jpg',  */
+ 
+
 
 
   ];
@@ -161,16 +168,16 @@ export default function ScrollingAnimation({ isAtTop }) {
             <div className="title-tag">Refine Living</div>
           </div> 
  */}
-          <div className="main-image-wrapper" ref={mainImgRef}>
-      {/*     <video 
-              src="/clothingIntroVideo.mp4" 
+          <div className="main-video-wrapper" ref={mainImgRef}>
+ <video 
+              src="/RangeVid.mp4" 
               muted 
               autoPlay 
               loop 
               playsInline
               className="hero-video"
-            />   */} 
-      <SlantedSlider images={images}/>  
+            />   
+
           </div>
 
           <div style={{ opacity: isAtTop ? 1 : 0 }} className="store-scroll-down-wrapper">

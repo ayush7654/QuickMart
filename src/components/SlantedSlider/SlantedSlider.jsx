@@ -1,5 +1,6 @@
 import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import "./SlantedSlider.css";
+import CarouselNav from "../CarouselNav/CarouselNav";
 
 // Values read from the site's inline styles in DevTools
 const ROTATE = 7; // deg
@@ -195,18 +196,27 @@ export default function SlantedSlider({ images, texts = SITE_FEATURES, height = 
           <div className="slider__mask">
             <div className="slider__reveal">
               <div className="slider__media">
-                <SlideMedia
-                  src={images[i]}
-                  playing={i === current && previous === null}
-                  rewind={!active}
-                />
+           <SlideMedia
+  src={images[i]}
+   playing={active}   /* To pause video while transition - playing={i === current && previous === null} */
+  rewind={!active}
+/>
               </div>
               {/* Dark tint, under the text */}
               <div className="slider__tint" />
               {/* Inside the mask, so the slanted edge cuts the text too */}
               <div className="slider__content">
                 {active && <RevealText text={texts[i % texts.length]} />}
+                     <div className="slider_navigation">
+                     <CarouselNav
+                 list={images}
+                  activeIndex={slide.current}
+               
+                />
               </div>
+           
+              </div>
+         
             </div>
           </div>
         </div>
