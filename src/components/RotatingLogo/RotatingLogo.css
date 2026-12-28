@@ -1,0 +1,20 @@
+.rotating-logo {
+  display: block;
+}
+
+.rotating-logo__ring {
+  transform-origin: 160px 160px; /* centre of the viewBox */
+  animation: rotating-logo-spin 20s linear infinite; /* higher is slower */
+}
+
+@keyframes rotating-logo-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .rotating-logo__ring {
+    animation: none;
+  }
+}

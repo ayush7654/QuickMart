@@ -1,33 +1,18 @@
 import React, { useState } from "react";
 import "./Account.css";
 import SignUpForm from "../SignUpForm/SignUpForm";
+import CrossfadeSlider from "../CrossfadeSlider/CrossfadeSlider";
 import AccountUI from "./AccountUI/AccountUI";
-const TESTIMONIALS = [
-  {
-    tags: ["Endless Variety"],
-    quote:
-      "Millions of products across every category",
-    author: "Sara Bright",
-    role: "Freelancer Designer",
-    background:'account-stock5.jpg'
-  },
-  {
-    tags: ["Best Prices"],
-    quote:
-      "Unbeatable deals and everyday value",
-    author: "Marcus Chen",
-    role: "Lead Product Designer",
-    background:'storeImg3.jpg'
-  },
-  {
-    tags: ["Fast Delivery"],
-    quote:
-      "Quick, reliable shipping right to your door.",
-    author: "Elena Rostova",
-    role: "Creative Director",
-    background:'storeImg4.jpg'
-  },
-];
+
+
+  const images = [
+    "/gridImg4.jpg",
+    "/gridImg5.jpg",
+    "/gridImg1.jpg",
+    "/gridImg12.jpg",
+
+
+  ];
 
 export default function Account() {
   const [formData, setFormData] = useState({
@@ -45,99 +30,35 @@ export default function Account() {
     console.log("Account creation submitted:", formData);
   };
 
-  const handlePrev = () => {
-    setActiveIndex((prev) =>
-      prev === 0 ? TESTIMONIALS.length - 1 : prev - 1
-    );
-  };
+  
 
-  const handleNext = () => {
-    setActiveIndex((prev) =>
-      prev === TESTIMONIALS.length - 1 ? 0 : prev + 1
-    );
-  };
 
-  const currentTestimonial = TESTIMONIALS[activeIndex];
+  
 
   return (
     <main className="signup-page">
-      <div className="signup-container">
-        {/* Left Column: Form */}
-       <SignUpForm/>
+  <div className="account-UI-wrapper">
+<div className="account-left account-half">
+  <SignUpForm/>
+</div>
 
-        {/* Right Column: Warm Gradient Testimonial Card + Cutout Nav Buttons */}
-        <aside className="showcase-column" aria-label="Customer testimonial">
-          <div className="showcase-card"  style={{backgroundImage:`url(${TESTIMONIALS[activeIndex].background})`}} >
+<div className="account-right account-half">
 
-      {/*     <AccountUI/>
- */}
-            <div className="showcase-content">
-              <div className="tag-row">
-                {currentTestimonial.tags.map((tag) => (
-                  <span key={tag} className="pill-tag">
-                    {tag}
-                  </span>
-                ))}
-              </div>
 
-              <div className="quote-glass">
-                <blockquote className="quote-text">
-                  {currentTestimonial.quote}
-                </blockquote>
-              </div>
+<CrossfadeSlider images={images}/>
 
-              <div className="author-block">
-                <div className="author-name">{currentTestimonial.author}</div>
-                <div className="author-role">{currentTestimonial.role}</div>
-              </div>
-            </div>
-          </div>
+<div className="account-right-content">
+  
 
-          {/* Bottom-right navigation arrows */}
-          <div className="nav-controls">
-            <button
-              type="button"
-              className="nav-btn"
-              onClick={handlePrev}
-              aria-label="Previous testimonial"
-            >
-              <svg
-                width="18"
-                height="18"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                strokeWidth="1.8"
-                strokeLinecap="round"
-                strokeLinejoin="round"
-              >
-                <path d="M19 12H5" />
-                <path d="m12 19-7-7 7-7" />
-              </svg>
-            </button>
-            <button
-              type="button"
-              className="nav-btn"
-              onClick={handleNext}
-              aria-label="Next testimonial"
-            >
-              <svg
-                width="18"
-                height="18"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                strokeWidth="1.8"
-                strokeLinecap="round"
-                strokeLinejoin="round"
-              >
-                <path d="M5 12h14" />
-                <path d="m12 5 7 7-7 7" />
-              </svg>
-            </button>
-          </div>
-        </aside>
-      </div>
+  
+
+  <span>Anything you want. <br />Right at your door.</span>
+</div>
+
+   <div className="account-logo"> <img src="sampleSiteLogo9.png" alt="" /> </div>
+</div>
+</div> 
+
     </main>
   );
 }

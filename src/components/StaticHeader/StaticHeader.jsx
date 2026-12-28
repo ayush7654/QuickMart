@@ -11,6 +11,7 @@ import AnimatedUnderline from '../AnimatedUnderline/AnimatedUnderline';
 import { HiUser , HiOutlineUser} from 'react-icons/hi2';
 import { FiShoppingBag } from 'react-icons/fi';
 import SiteLogo from '../SiteLogo/SiteLogo';
+import RotatingLogo from '../RotatingLogo/RotatingLogo';
 
 
 export default function StaticHeader(
@@ -103,10 +104,16 @@ useEffect(() => {
 
      
      <Link to ='/' className="site-logo-wrapper"> 
-                 
-             <span className="site-logo"> <img src='/sampleSiteLogo9.png'/></span> 
+           
+          <span className="site-logo">
+           <img src="/patchwork-handdrawn.svg" alt="Patchwork"  />  
+              
+            
+             </span>    
+         {/*    <RotatingLogo size={80} />   */}
+           
         
-             <SiteLogo/> 
+        <SiteLogo/>    
                
      </Link>
 
@@ -119,9 +126,9 @@ useEffect(() => {
 
 
 
-      <TransitionLink to='/store' className='header-nav'>
+   <TransitionLink to='/store' className='header-nav'>
       <AnimatedUnderline>Shop</AnimatedUnderline>
-      </TransitionLink>
+      </TransitionLink> 
 
        <span className='header-nav'
      onClick={()=>{setIsPanelOpen(true),setCurrentPanel('openMenu')}}>
@@ -139,10 +146,10 @@ useEffect(() => {
         <Link to='/testing' className='header-nav'
 
 >
-   <AnimatedUnderline>Wishlist</AnimatedUnderline>
+   {/* <AnimatedUnderline>Wishlist</AnimatedUnderline> */}
 
 
-    </Link>
+    </Link> 
 
   
 
@@ -168,14 +175,14 @@ useEffect(() => {
 
             <div className='header-icon'
              onClick={()=>{setIsPanelOpen(true),setCurrentPanel('openSearch')}}>
-     <Search size={20} strokeWidth={1.5} />
+     <Search size={20} strokeWidth={2} />
     </div>
 
     
     <div className='header-icon' 
     onClick={()=>{setIsPanelOpen(true),setCurrentPanel('openCart')}}>
      {location.pathname === "/cart" ?
-      (< RiShoppingBag3Fill  />   ) : ( <FiShoppingBag style={{ strokeWidth: "1.5" }} /> )}
+      (< RiShoppingBag3Fill  />   ) : ( <RiShoppingBag3Fill  /> )}
       </div> 
        
 
@@ -186,7 +193,7 @@ useEffect(() => {
         className='header-icon'>
 
        { location.pathname == "/Login" ? 
-        < HiUser/>:<HiOutlineUser strokeWidth={1.5} />}   
+        < HiUser/>:<HiUser  />}   
        </TransitionLink>    
 
     </div> 

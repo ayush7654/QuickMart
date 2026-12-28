@@ -7,11 +7,7 @@ import { ChevronDown } from "lucide-react";
 
  import "./Testing.css";
 import SignUpForm from "../SignUpForm/SignUpForm";
-
-import ScrollImageTransition from "../ScrollImageTransition/ScrollImageTransition";
-import SlantedSlider from "../SlantedSlider/SlantedSlider";
 import CrossfadeSlider from "../CrossfadeSlider/CrossfadeSlider";
-
 
 
 
@@ -55,9 +51,6 @@ const SITE_FEATURES = [
 
 <div className="account-right account-half">
 
-{/*  <SlantedSlider images={images}/>   */}
-
-{/* <img src="gridImg12.jpg" alt="" /> */}
 
 <CrossfadeSlider images={images}/>
 

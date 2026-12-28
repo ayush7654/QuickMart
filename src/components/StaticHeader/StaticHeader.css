@@ -13,9 +13,10 @@
     font-weight: 400;
    transform: translateY(0rem);
     transition: transform .5s cubic-bezier(0.25, 1, 0.5, 1),
-   backdrop-filter 0.3s ease-in-out,
+
      box-shadow 0.5s ease-in-out;
      border: 0px solid red;
+
 
      
 
@@ -63,10 +64,7 @@ place-items: center;
 .static-header-content {
     width: 90%;
     height: 100%;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-
+    position: relative;
 }
 
 .static-header-wrapper.header-force-white {
@@ -75,10 +73,13 @@ place-items: center;
 
 }
 
-.static-header-wrapper.header-force-black {
+.static-header-wrapper.header-force-black{
 
-  background-color: rgba(255, 255, 255,0);
-  backdrop-filter: blur(0px);
+ background-color: rgba(255, 255, 255,.85);
+  backdrop-filter: blur(30px);  
+
+
+  
  
 
   
@@ -91,18 +92,13 @@ place-items: center;
 .site-logo-wrapper{
  
 
-    font-size: 1.25rem;
-    font-family: 'Jost';
-    font-family: 'Roboto';
   display: flex;
   align-items: center;
     gap:2px;
     position: absolute;
-    left: 50%;
-  
+        left: 50%;
     transform: translateX(-50%);
-
-  
+    top: .5rem;
 
 }
 
@@ -111,6 +107,7 @@ place-items: center;
     display: grid;
     place-items: center;
     border: 0px solid red;
+  
 
 
 
@@ -121,6 +118,7 @@ place-items: center;
       height: 100%;
       object-fit: cover;
       filter: brightness(0);
+   
      
     }
 
@@ -160,14 +158,16 @@ place-items: center;
     display: flex;
     align-items: center;
     gap: 3rem;
-    font-size:.9rem; 
+    font-size:.8rem; 
     font-family: 'Inter';
-    font-weight: 500;
-    
+    font-weight: 600;
+ letter-spacing: .03rem;
 
 font-family: 'Manrope';
-
-
+text-transform: uppercase;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
 
     
 
@@ -185,7 +185,7 @@ font-family: 'Manrope';
 
 .header-nav{
 
-    filter: brightness(0);
+    filter: brightness(1);
     user-select: none;
 
 
@@ -205,6 +205,10 @@ font-family: 'Manrope';
     justify-content: end;
     align-items: center;
     gap: 1rem;
+        position: absolute;
+    right: 0%;
+    top: 50%;
+    transform: translateY(-50%);
 
   
 }

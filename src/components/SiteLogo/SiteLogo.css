@@ -14,9 +14,10 @@
 .site-logo-animation1 {
   font-size: 8rem;
   font-weight: 600;
-  letter-spacing: 0.0em;
+  letter-spacing: .5rem;
   white-space: nowrap;
     font-family: 'Marcellus';
     font-family: 'Figtree';
+   font-family: 'Manrope';
   
 }
