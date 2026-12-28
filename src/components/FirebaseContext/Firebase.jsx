@@ -28,6 +28,11 @@ export const useFirebase=()=>useContext(FirebaseContext)
 export const FirebaseProvider=(props)=>{
 
   const [currentUser,setCurrentUser]= useState(null)
+  const [formData, setFormData] = useState({
+    name: "",
+    email: "",
+    password: "",
+  });
   const [authLoading, setAuthLoading] = useState(true);
 
 
@@ -115,7 +120,9 @@ const SignUpUser = async (email, password, username) => {
          storeDataInFB,
          getDataFromFB, 
          deleteDataInFB,
-         authLoading
+         authLoading,
+         formData, 
+         setFormData
          }}>
       {props.children}
   </FirebaseContext.Provider>

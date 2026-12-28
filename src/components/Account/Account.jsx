@@ -15,25 +15,7 @@ import AccountUI from "./AccountUI/AccountUI";
   ];
 
 export default function Account() {
-  const [formData, setFormData] = useState({
-    name: "",
-    email: "",
-    password: "",
-  });
-  const [showPassword, setShowPassword] = useState(false);
-  const [activeIndex, setActiveIndex] = useState(0);
 
-
-
-  const handleSubmit = (e) => {
-    e.preventDefault();
-    console.log("Account creation submitted:", formData);
-  };
-
-  
-
-
-  
 
   return (
     <main className="signup-page">

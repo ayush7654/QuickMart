@@ -1,6 +1,7 @@
 import { Children, useEffect, useLayoutEffect, useRef, useState } from "react";
 import "./CrossfadeSlider.css";
 import CarouselNav from "../CarouselNav/CarouselNav";
+import { signInWithEmailAndPassword } from 'firebase/auth';
 
 const AUTOPLAY_DELAY = 4000; // ms each slide rests after its fade
 const FADE_DURATION = 1400; // ms
@@ -23,7 +24,11 @@ const SITE_FEATURES = [
     <span>you have yet to make.</span>
   </>,
   <>
-    <span>Refine living with</span>
+
+
+
+  
+    <span>Refine living signInWithEmailAndPassword</span>
 {/*     <span>to something new,</span>
     <span>for every you.</span> */}
   </>,

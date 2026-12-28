@@ -1,5 +1,8 @@
 import { NavLink } from "react-router-dom";
 import "./ProfileSidebar.css";
+import { useFirebase } from "../../FirebaseContext/Firebase";
+import { useNavigate } from "react-router-dom";
+
 
 const NAV_ITEMS = [
   { label: "Order history", to: "/profile/orders" },
@@ -12,9 +15,29 @@ const NAV_ITEMS = [
 export default function ProfileSidebar({
   userName = "Ayush",
   userEmail = "1ayushshrivastava@gmail.com",
-  onSignOut,
+
   helpUrl = "/help",
 }) {
+
+    const {SignOutUser,setFormData}= useFirebase();
+    const navigate = useNavigate();
+  
+const SignOut = async () => {
+  try {
+    await SignOutUser();
+    setFormData({
+      name: "",
+      email: "",
+      password: "",
+    });
+    navigate("/login");
+  } catch (error) {
+    console.error("Sign out failed:", error);
+  }
+};
+
+
+
   return (
     <aside className="profile-sidebar">
       <div className="sidebar-header">
@@ -39,7 +62,7 @@ export default function ProfileSidebar({
       </nav>
 
       <div className="sidebar-actions">
-        <button type="button" className="sidebar-text-btn" onClick={onSignOut}>
+        <button type="button" className="sidebar-text-btn" onClick={SignOut}>
           Sign out
         </button>
 

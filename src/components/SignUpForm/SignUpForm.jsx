@@ -2,48 +2,36 @@ import React ,{useState} from 'react'
 import './SignUpForm.css'
 import { div } from 'framer-motion/client';
 import { useFirebase } from '../FirebaseContext/Firebase';
+import { useNavigate } from "react-router-dom";
 export default function SignUpForm() {
 
     const [mode, setMode] = useState("login");
       const [showPassword, setShowPassword] = useState(false);
-
-      const firebase= useFirebase();
-
-
-     const [formData, setFormData] = useState({
-    name: "",
-    email: "",
-    password: "",
-  });
-
-  /* form submit functions  */
-
-        const SignUp=()=>{
-        firebase.SignUpUser(formData.email,formData.password,formData.name)
-             setFormData({
-    name: " ",
-    email: " ",
-    password: " ",
-  });
-             
-       
-      
-    }
-
-    
-    const SignIn=()=>{
-        firebase.SignInUser(formData.email,formData.password)
-    }
+const navigate = useNavigate();
+      const {SignUpUser,SignInUser,formData, setFormData}= useFirebase();
 
 
-    const SignOut=()=>{
-        firebase.SignOutUser();
-                 setFormData({
-    name: " ",
-    email: " ",
-    password: " ",
-  });
-    }
+ 
+  const SignUp = async () => {
+  try {
+    await SignUpUser(formData.email, formData.password, formData.name);
+    setFormData({ name: "", email: "", password: "" });
+    navigate("/profile");
+  } catch (error) {
+    console.error("Sign up failed:", error);
+  }
+};
+
+const SignIn = async () => {
+  try {
+    await SignInUser(formData.email, formData.password);
+    setFormData({ name: "", email: "", password: "" });
+    navigate("/profile");
+  } catch (error) {
+    console.error("Sign in failed:", error);
+  }
+};
+
 
 
 
