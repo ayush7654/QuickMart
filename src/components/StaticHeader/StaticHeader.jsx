@@ -12,7 +12,8 @@ import { HiUser , HiOutlineUser} from 'react-icons/hi2';
 import { FiShoppingBag } from 'react-icons/fi';
 import SiteLogo from '../SiteLogo/SiteLogo';
 import RotatingLogo from '../RotatingLogo/RotatingLogo';
-
+import { PiHandbagSimple } from 'react-icons/pi';
+import { PiUser , PiUserCheck ,PiUserFill ,PiUserCheckFill } from 'react-icons/pi';
 
 export default function StaticHeader(
   {
@@ -35,6 +36,9 @@ const [headerTheme, setHeaderTheme] = useState('black');
 
   const storeHeader = [''].includes(location.pathname);
 
+  const hideHeaderbar = ['/'].includes(location.pathname) && isAtTop ;
+
+  console.log(hideHeaderbar)
 
 useEffect(() => {
     const sections = document.querySelectorAll("[data-header-theme]");
@@ -88,12 +92,12 @@ useEffect(() => {
         : "header-force-black"
     }
   ${isIdle &&  storeHeader ? "static-header-hidden" : ""} 
-    ${!isAtTop ? 'hide-header-bar':'' }`}
+    ${hideHeaderbar ? '':'hide-header-bar' }`}
 
-  style={{ '--header-translate': storeHeader ? '-100%' : '0rem' }}
+ style={{ '--header-translate': storeHeader ? '-100%' : '0rem' }} 
 >
 
-     <div className="header-bar-wrapper">
+ <div className="header-bar-wrapper">
       <HeaderBar/>
      </div>
 
@@ -102,24 +106,12 @@ useEffect(() => {
    <div className="static-header-content">
    
 
-     
-     <Link to ='/' className="site-logo-wrapper"> 
-           
-          <span className="site-logo">
-           <img src="/patchwork-handdrawn.svg" alt="Patchwork"  />  
-              
-            
-             </span>    
-         {/*    <RotatingLogo size={80} />   */}
-           
-        
-        <SiteLogo/>    
-               
-     </Link>
+        <SiteLogo/>  
 
    
+   
 
-  <div className="header-nav-wrapper">
+  <div className="header-nav-wrapper left-header-nav">
 
  
 
@@ -171,18 +163,36 @@ useEffect(() => {
     </div>
 
 
+{/*  <div className="header-nav-wrapper right-header-nav">
+  <span className="header-nav"
+    onClick={()=>{setIsPanelOpen(true),setCurrentPanel('openSearch')}}>
+    <AnimatedUnderline>Search</AnimatedUnderline>
+  </span>
+    
+        <span className="header-nav"
+        onClick={()=>{setIsPanelOpen(true),setCurrentPanel('openCart')}}>
+          <AnimatedUnderline>Cart(0)</AnimatedUnderline>
+        </span>
+
+            <span className="header-nav">
+              <AnimatedUnderline>Account</AnimatedUnderline>
+            </span>
+</div>  */}
+ 
       <div className="header-icon-wrapper">
 
-            <div className='header-icon'
+        
+
+         <div className='header-icon'
              onClick={()=>{setIsPanelOpen(true),setCurrentPanel('openSearch')}}>
-     <Search size={20} strokeWidth={2} />
+     <Search size={22} strokeWidth={1.5} />
     </div>
 
     
     <div className='header-icon' 
     onClick={()=>{setIsPanelOpen(true),setCurrentPanel('openCart')}}>
      {location.pathname === "/cart" ?
-      (< RiShoppingBag3Fill  />   ) : ( <RiShoppingBag3Fill  /> )}
+      (< RiShoppingBag3Fill  />   ) : ( <PiHandbagSimple  strokeWidth={1.5} /> )}
       </div> 
        
 
@@ -193,7 +203,7 @@ useEffect(() => {
         className='header-icon'>
 
        { location.pathname == "/Login" ? 
-        < HiUser/>:<HiUser  />}   
+        <PiUserFill/>:<PiUser strokeWidth={2} />}   
        </TransitionLink>    
 
     </div> 

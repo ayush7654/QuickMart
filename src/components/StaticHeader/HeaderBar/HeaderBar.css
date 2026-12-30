@@ -17,6 +17,7 @@
 
 
 
+
 .bar-track {
     display: flex;
     width: max-content;
@@ -36,8 +37,9 @@
 }
 
 .bar-content span {
-    font-size: .65rem;
+    font-size: .7rem;
     letter-spacing: .05em;
+    font-weight: 500;
     white-space: nowrap;
  
 }

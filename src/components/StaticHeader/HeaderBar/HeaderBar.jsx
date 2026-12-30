@@ -22,7 +22,9 @@ export default function HeaderBar() {
             <span>SHOP THE LATEST COLLECTION</span>
             <span>✦</span>
         </div>
-    </div>
+    </div> 
+
+
 </div>
   )
 }

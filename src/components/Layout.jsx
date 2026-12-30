@@ -104,7 +104,7 @@ const overlayVisible = isPanelOpen;
     <div  className={`root${isHomePage ?'home':'nothome'} ${isPanelOpen?currentPanel:''} `} style={{position:"relative"}}>
 
 
-  
+
 
 <div className={`overlay-blur ${overlayVisible ? 'is-visible' : ''}`}></div>
 

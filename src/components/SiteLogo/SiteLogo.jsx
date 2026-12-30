@@ -2,6 +2,8 @@
 import { motion, useScroll, useTransform } from "framer-motion";
 import { useLocation } from "react-router-dom";
 import './SiteLogo.css'
+import { Link } from "react-router-dom";
+import { span } from 'framer-motion/client';
 export default function SiteLogo() {
 
   const { scrollY } = useScroll();
@@ -17,13 +19,13 @@ export default function SiteLogo() {
     const y = useTransform(
     scrollY,
     [0, innerHeight],
-    onHomePage ? ["0vh", "-42vh"] : ["-42vh", "-42vh"]
+    onHomePage ? ["0vh", "-40vh"] : ["-40vh", "-40vh"]
   );
 
   const scale = useTransform(
     scrollY,
     [0, innerHeight],
-    onHomePage ? [1, 0.09] : [0.09, 0.09]
+    onHomePage ? [1, 0.35] : [0.35, 0.35]
   );
 
   
@@ -36,7 +38,9 @@ export default function SiteLogo() {
         className="site-logo-animation1"
         style={{ y, scale }}
       >
-        PATCHWORK
+      <Link to='/' className="scaling-logo" >
+        <img src="impuls-logo.svg" alt="" />
+      </Link>
       </motion.div>
     </div>
   );

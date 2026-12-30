@@ -6,9 +6,11 @@
   display: flex;
   justify-content: center;
   align-items: center;
-  pointer-events: none;
-  z-index: 1000;
+
+
   height: 100vh;
+
+
 }
 
 .site-logo-animation1 {
@@ -19,5 +21,26 @@
     font-family: 'Marcellus';
     font-family: 'Figtree';
    font-family: 'Manrope';
+   cursor: pointer;
   
 }
+
+.scaling-logo{
+
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+
+
+}
+
+/* .scaling-logo{
+  filter: brightness(1);
+  
+}
+
+    .static-header-wrapper.header-force-white .scaling-logo {
+ filter: brightness(1);
+    }
+ */
+
