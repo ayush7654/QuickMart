@@ -320,7 +320,7 @@ useEffect(() => {
           
             
              <div className="store-info-section store-bar-left">
-                                        <GridToggle
+       <GridToggle
    activeLayout={activeLayout}
    setActiveLayout={setActiveLayout}
    />
@@ -341,6 +341,9 @@ useEffect(() => {
                  storeSearch={storeSearch}
                  setStoreSearch={setStoreSearch}
                  /> 
+
+
+                 
      <div className="store-filter-button"
      onClick={()=>{setIsPanelOpen(true),setCurrentPanel('openFilter')}}>
                < LuSlidersHorizontal size={18}  />

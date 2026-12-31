@@ -19,13 +19,13 @@ export default function SiteLogo() {
     const y = useTransform(
     scrollY,
     [0, innerHeight],
-    onHomePage ? ["0vh", "-40vh"] : ["-40vh", "-40vh"]
+    onHomePage ? ["0vh", "-42vh"] : ["-42vh", "-42vh"]
   );
 
   const scale = useTransform(
     scrollY,
     [0, innerHeight],
-    onHomePage ? [1, 0.35] : [0.35, 0.35]
+    onHomePage ? [1, 0.25] : [0.25, 0.25]
   );
 
   

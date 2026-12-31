@@ -14,7 +14,7 @@ import SiteLogo from '../SiteLogo/SiteLogo';
 import RotatingLogo from '../RotatingLogo/RotatingLogo';
 import { PiHandbagSimple } from 'react-icons/pi';
 import { PiUser , PiUserCheck ,PiUserFill ,PiUserCheckFill } from 'react-icons/pi';
-
+import ScrollButton from '../ScrollingButton/ScrollingButton';
 export default function StaticHeader(
   {
   setCurrentPanel,
@@ -104,9 +104,13 @@ useEffect(() => {
   <div className='static-header' >
 
    <div className="static-header-content">
-   
+    
+    
 
-        <SiteLogo/>  
+<div className="impuls-site-logo">
+<img src="impuls-logo.svg" alt="IMPULS" /> 
+</div>
+       
 
    
    
@@ -119,29 +123,29 @@ useEffect(() => {
 
 
    <TransitionLink to='/store' className='header-nav'>
-      <AnimatedUnderline>Shop</AnimatedUnderline>
+     <ScrollButton text='Shop' />
       </TransitionLink> 
 
        <span className='header-nav'
      onClick={()=>{setIsPanelOpen(true),setCurrentPanel('openMenu')}}>
-       <AnimatedUnderline>Menu</AnimatedUnderline>
+       <ScrollButton text='Menu' />
     </span> 
 
     <span className='header-nav'
 
   onClick={()=>setCollectionOpen(true)}>
-   <AnimatedUnderline>Collection</AnimatedUnderline>
+  <ScrollButton text='Collection' />
 
 
     </span>
 
-        <Link to='/testing' className='header-nav'
+   <Link to='/testing' className='header-nav'
 
 >
-   {/* <AnimatedUnderline>Wishlist</AnimatedUnderline> */}
+<ScrollButton text='Wishlist' />
 
 
-    </Link> 
+    </Link>  
 
   
 
@@ -163,21 +167,6 @@ useEffect(() => {
     </div>
 
 
-{/*  <div className="header-nav-wrapper right-header-nav">
-  <span className="header-nav"
-    onClick={()=>{setIsPanelOpen(true),setCurrentPanel('openSearch')}}>
-    <AnimatedUnderline>Search</AnimatedUnderline>
-  </span>
-    
-        <span className="header-nav"
-        onClick={()=>{setIsPanelOpen(true),setCurrentPanel('openCart')}}>
-          <AnimatedUnderline>Cart(0)</AnimatedUnderline>
-        </span>
-
-            <span className="header-nav">
-              <AnimatedUnderline>Account</AnimatedUnderline>
-            </span>
-</div>  */}
  
       <div className="header-icon-wrapper">
 

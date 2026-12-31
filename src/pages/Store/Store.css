@@ -101,17 +101,15 @@
     font-weight: 400;
     color:black;
   
-    z-index: 9;
+    z-index: 999;
     background-color: white;
-border: 0px solid black;
+
 position: relative;
 padding: 2rem 0rem;
 
-  
-    
-  
  
 }
+
 
 .store-category{
  position: absolute;
@@ -133,6 +131,7 @@ padding: 2rem 0rem;
   height: 100%;
   display: grid;
   place-items: center;
+
 
   
 }

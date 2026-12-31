@@ -2,14 +2,14 @@
 
 .static-header-wrapper {
     position: fixed;
-    top: 0px;
+    top: 2rem;
     width: 100%;
     z-index: 1000;
     display: flex;
     flex-direction: column;
     align-items: center;
-    height: 7rem;
-    background-color: transparent;
+    height: 5rem;
+
     font-weight: 400;
    transform: translateY(0rem);
     transition: transform .5s cubic-bezier(0.25, 1, 0.5, 1),
@@ -32,6 +32,7 @@ height: 1.5rem;
 width: 100%;
 display: flex;
 justify-content: center;
+display: none;
 
 
 
@@ -57,7 +58,10 @@ flex:1;
 position: relative;
 display: grid;
 place-items: center;
- color: white;
+
+
+
+
 
 }
 
@@ -66,23 +70,40 @@ place-items: center;
     width: 90%;
     height: 100%;
     position: relative;
+
+    
 }
 
 .static-header-wrapper.header-force-white {
    
+  color: white;
   
 
 }
 
-.static-header-wrapper.header-force-black{
 
- mix-blend-mode: difference;
 
+.impuls-site-logo{
+  position: absolute;
+  top: 50%;
+  left: 0%;
+  transform: translateY(-50%);
 
 
 }
 
+.impuls-site-logo img{
+ width: 5rem;
+ filter: brightness(0);
 
+}
+
+
+.header-force-white .impuls-site-logo img{
+ 
+ filter: brightness(1);
+
+}
 
 
 
@@ -100,7 +121,7 @@ place-items: center;
     font-size:1rem; 
     font-family: 'Inter';
     font-weight: 400;
- letter-spacing: .03rem;
+
 
 font-family: 'Inter';
 font-family: 'Manrope';
@@ -115,7 +136,24 @@ font-family: 'Manrope';
 }
 
 .left-header-nav{
-  
+  top: 50%;
+ left: 50%;
+  transform: translate(-50%,-50%);
+ padding: .4rem 3rem;
+ border-radius: 100px;
+ font-weight: 500;
+ font-size: .95rem;
+}
+
+.header-force-white .left-header-nav{
+   backdrop-filter: blur(50px);
+ background-color: rgb(255,255,255,.2);
+}
+
+.header-force-black .left-header-nav{
+   backdrop-filter: blur(50px);
+ background-color:  rgb(150,150,150,.2);
+
 }
 
 .right-header-nav{
@@ -167,15 +205,6 @@ font-family: 'Manrope';
 
 }
 
-.static-header-wrapper.header-force-white .header-icon{
-
-/*   background-color: transparent;
-  backdrop-filter: blur(10px); */
-
-
-
-
-}
 
 
    .home-menu-ph{
